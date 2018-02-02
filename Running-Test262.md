@@ -1,4 +1,4 @@
-*build jsc*
+*build jsc first*
 
 ```sh
 > time run-jsc-stress-tests  JSTests/test262.yaml
