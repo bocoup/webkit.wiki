@@ -1,6 +1,10 @@
 *build jsc*
 
+```sh
 > time run-jsc-stress-tests  JSTests/test262.yaml
+```
+
+```
 Using the following jsc path: /Users/leo/dev/webkit/WebKitBuild/Release/jsc
 
 
@@ -15,3 +19,4 @@ test262.yaml/test262/test/language/statements/for-await-of/async-gen-decl-dstr-o
 real	10m48.986s
 user	24m33.958s
 sys	23m2.210s
+```
