@@ -43,6 +43,8 @@ You can specify a required Perl version in the cpanfile by adding the following 
 
 To install dependencies from a `cpanfile`, run `carton install`.
 
+More documentation on the cpanfile [here](https://metacpan.org/pod/distribution/Module-CPANfile/lib/cpanfile.pod).
+
 ---
 
 
