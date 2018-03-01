@@ -21,10 +21,29 @@ Switch to Perl 5.8.8
 
 Install cpanminus
 
-`curl -L https://cpanmin.us | perl - App::cpanminus`
+`perlbrew install-cpanm`
 
+---
 
---- continues
+Install Carton
+
+`cpanm install Carton`
+
+---
+
+If you don't have a cpanfile yet, create one (`touch cpanfile`) and run `carton install`. This will create a `cpanfile.snapshot` file and a `./local/` folder. This folder should be ignored in the version control.
+
+If you need to save the installed dependencies, search for the use of `carton bundle` and `carton install --cached`, but do not export the created `local` folder.
+
+You can specify a required Perl version in the cpanfile by adding the following line:
+
+`requires 'perl', '5.8.8';`
+
+---
+
+To install dependencies from a `cpanfile`, run `carton install`.
+
+---
 
 
 
