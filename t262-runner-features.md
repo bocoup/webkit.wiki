@@ -10,8 +10,8 @@ _checkbox for already implemented features_
 - [x] adds custom harness files (from the includes tags)
 - [x] adds the `$262` agent helper
 - [x] split test cases in different scenarios (strict mode, non strict mode)
-    - [ ] Using `--strict-file=`
-    - [ ] Using `--module-file=`
+    - [x] Using `--strict-file=`
+    - [x] Using `--module-file=`
 - [x] async tests (uses `--test262-async`)
 - [x] negative tests (uses `--exception=`)
 - [x] report results
