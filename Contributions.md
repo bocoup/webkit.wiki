@@ -11,8 +11,8 @@ Patch | [183575: Add label on github when exporting wpt tests to w3c/web-platfor
 Patch | [184278: Resync idlharness web-platform-tests up to 94b33b573a069ae5170104ca581a354a35762536](https://bugs.webkit.org/show_bug.cgi?id=184278) | Fixed
 Patch | [184299: Sync 2dcontext, FileAPI, IndexedDB, background-fetch, credential-management, custom-elements, dom, encoding, and fetch web-platform-tests to 94b33b573a069ae5170104ca581a354a35762536](https://bugs.webkit.org/show_bug.cgi?id=184299) | Fixed
 Patch | [184333: sync remaining web-platform-tests to 94b33b573a069ae5170104ca581a354a35762536](https://bugs.webkit.org/show_bug.cgi?id=184333) | Fixed
-WPT   | [Fix link to w3c-test.org in the running-tests docs](https://github.com/w3c/web-platform-tests/pull/9950) | Merged
-WPT   | [Do not print logs twice when running wpt lint](https://github.com/w3c/web-platform-tests/pull/10148) | In Review
+WPT   | [w3c/web-platform-tests#9950: Fix link to w3c-test.org in the running-tests docs](https://github.com/w3c/web-platform-tests/pull/9950) | Merged
+WPT   | [w3c/web-platform-tests#10148: Do not print logs twice when running wpt lint](https://github.com/w3c/web-platform-tests/pull/10148) | In Review
 
 ## WebKit
 
