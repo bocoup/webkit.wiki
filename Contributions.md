@@ -53,8 +53,18 @@ Feature | [Update to JSC runtime to use it's built-in $/$262 - which enables tes
 Patch | [Updated host DYLD_FRAMEWORK_PATH string match to avoid casing or rename mismatches #52](https://github.com/bterlson/eshost/pull/53) | Merged
 
 
-## test262-harness 
+## test262
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-? | [link]() | Filed
+PR    | [1480: ](https://github.com/tc39/test262/pull/1480) | Merged
+PR    | [1479: ](https://github.com/tc39/test262/pull/1479) | Merged
+PR    | [1463: ](https://github.com/tc39/test262/pull/1463) | Merged
+PR    | [1474: ](https://github.com/tc39/test262/pull/1474) | Merged
+PR    | [1494: ](https://github.com/tc39/test262/pull/1494) | Merged
+PR    | [1495: ](https://github.com/tc39/test262/pull/1495) | Merged
+
+PR    | [1463: ](https://github.com/tc39/test262/pull/1463) | Merged
+PR    | [1474: ](https://github.com/tc39/test262/pull/1474) | Merged
+PR    | [1494: ](https://github.com/tc39/test262/pull/1494) | Merged
+PR    | [1495: ](https://github.com/tc39/test262/pull/1495) | Merged
