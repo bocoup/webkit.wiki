@@ -18,6 +18,7 @@ WPT   | [PR 10148: Do not print logs twice when running wpt lint](https://github
 
 Type              | Description/Link | Status
 ------------------|------------------|-------
+Bug fix           | [182552: Nit fix for ruby script called through Perl](https://bugs.webkit.org/show_bug.cgi?id=182552) | Fixed
 New Feature       | [183343: Test262 runner and import scripts](https://bugs.webkit.org/show_bug.cgi?id=183343) | In Progress
 Test files        | [184266: Update Test262 to April 6 version](https://bugs.webkit.org/show_bug.cgi?id=184266) | Fixed
 Test262 files bug | [184425: Fix errant Test262 files with CRLF to use LF](https://bugs.webkit.org/show_bug.cgi?id=184425) | Fixed
