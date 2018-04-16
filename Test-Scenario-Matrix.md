@@ -3,8 +3,7 @@ Walk through the test changes and triggers the correct action based on the test 
 
 **def `CoalescingTests(newFailingTests)`**
 ```
-Identify similar tests based on their directory structure
-so they can all share a bugzilla issue.
+- Identify similar tests based on their directory structure so they can all share a bugzilla issue.
 ```
 
 **def `updateTestExpectationFile(testFilePath, status, buzillaId=None)`**
@@ -16,16 +15,16 @@ so they can all share a bugzilla issue.
 
 ```
 ```
-def updateSnapshot(testFilePath, status)
+def `updateSnapshot(testFilePath, status)`
 ```
 
 ```
-function removeDeletedTestReferenced(deletedTestsArray)
+def `removeDeletedTestReferenced(deletedTestsArray)`
 \\ Removes references to tests files that have been deleted
 ```
 
 ```
-function handleReanmedFiles()
+def `handleReanmedFiles()`
 Before merging in changes, we need should do an diff analysis of the rename files, and handle it with the follow steps before following the new SOP for updating tests:
 We rename and mv the snapshot file
 We rename and mv the .html file if applicable
