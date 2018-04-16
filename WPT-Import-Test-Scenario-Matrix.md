@@ -26,7 +26,7 @@ Walk through the test changes and triggers the correct action based on the test 
 
 ```
 
-**def `handleReanmedTests(GitdiffList)`**
+**def `updateReanmedTests(GitdiffList)`**
 ```
 Before merging in changes, we need should do a diff analysis of the rename files, and handle it with the following steps before following the new SOP for updating tests:
 - We rename and mv the snapshot file
