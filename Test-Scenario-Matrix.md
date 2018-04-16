@@ -1,3 +1,7 @@
+Note webdriver tests are not imported.
+Note we will do the flaky check for every test
+
+
 | Scenerio                                        | TestHarness Test                             | Ref                                                  |
 |-------------------------------------------------|----------------------------------------------|------------------------------------------------------|
 | New TestFile (Pass)                             | record snapshot, flaky check                 | No Action                                            |
