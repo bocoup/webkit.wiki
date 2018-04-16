@@ -1,8 +1,17 @@
-Algorithms for Import Test Scenarios Matrix
-Testing Scenarios
+## Psuedo Code Algorithms for Import Test Scenarios Matrix
 Walk through the test changes and triggers the correct action based on the test result status
-Test Coalescing algorithm 
+
+**Coalescing Tests**
 Identify similar tests based on their directory structure so they can all share a bugzilla issue.
+
+```
+function CoalescingTests(newFailingTests)
+```
+
+```
+function updateTestExpectationFile()
+```
+
 Update TestExpectation file
 Needs to update without duplication entries, if a file is already referenced with a different status the existing reference should be updated
 Needs to append to the file and not overwrite
