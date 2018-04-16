@@ -1,22 +1,22 @@
 ## Psuedo Code Algorithms for Import Test Scenarios Matrix
 Walk through the test changes and triggers the correct action based on the test result status
 
-**function `CoalescingTests(newFailingTests)`**
+**def `CoalescingTests(newFailingTests)`**
 ```
 Identify similar tests based on their directory structure
 so they can all share a bugzilla issue.
 ```
 
-**function `updateTestExpectationFile(testFilePath, status, buzillaId)`**
+**def `updateTestExpectationFile(testFilePath, status, buzillaId=None)`**
 ```
-// update the status without duplication entries, if a file is already referenced with a different status the existing reference should be updated
-// Needs to update without duplication entries, if a file is already referenced with a different status the existing reference should be updated
-// Needs to append to the file and not overwrite
-// Needs to reference bugzilla id for tests if possible
+- Update the test expectation file without duplicating entries
+- If a file is already referenced with a different status the existing reference should be updated
+- Should append and not overwrite the file 
+- Should also update with the bugzilla id (if applicable)
 
 ```
 ```
-function updateSnapshot(testFilePath, status)
+def updateSnapshot(testFilePath, status)
 ```
 
 ```
