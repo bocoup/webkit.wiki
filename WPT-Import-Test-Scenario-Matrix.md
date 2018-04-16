@@ -1,13 +1,4 @@
-### Categorizing Test Failures
-- Failure Types: (should there own labels in Bugzilla) 
-- Tests always fail for the same reason
-- Tests always fail for diff  reason ex: blob:// URLs in the console 
-- Tests which crash
-- Tests which are flaky
-- Tests which timeout
-Note: this should fit in with the coalescing algorithm
-
-Legend
+### Legend
 - "record snapshot" regenerate new `-expected.txt` file using the --reset-results flag in `run-webkit-tests`
 - "update TestExpectations" updates the LayoutTests/TestExpectations (or platform specific file) with a new entry for the failing test or removes an entry for a deleted or now passing test
 - "🐞" opens a bugzilla issue for a failing test (similar failing tests may be coalesced into 1 bugzilla issue)
@@ -38,6 +29,16 @@ Legend
 Note: web driver tests are not imported.
 
 Note: we will do the flaky check for every test
+
+
+### Categorizing Test Failures
+- Failure Types: (should there own labels in Bugzilla) 
+- Tests always fail for the same reason
+- Tests always fail for diff  reason ex: blob:// URLs in the console 
+- Tests which crash
+- Tests which are flaky
+- Tests which timeout
+Note: this should fit in with the coalescing algorithm
 
 
 ## Psuedo Code Algorithms
