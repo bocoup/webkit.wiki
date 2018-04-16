@@ -8,16 +8,21 @@ Walk through the test changes and triggers the correct action based on the test 
 
 **def `updateTestExpectationFile(testFilePath, status, buzillaId=None)`**
 ```
-- Update the test expectation file without duplicating entries
+- Add/Update the test expectation file without duplicating entries
 - If a file is already referenced with a different status the existing reference should be updated
 - Should append and not overwrite the file 
 - Should also update with the bugzilla id (if applicable)
 
 ```
+
+**def `updateSnapshot(testFilePath, status)`**
 ```
-def `updateSnapshot(testFilePath, status)`
+- Add/Update the snapfile file without duplicating entries
+- If a file is already referenced with a different status the existing reference should be updated
+- Should append and not overwrite the file 
 ```
 
+**def `removeDeletedTestReferenced(deletedTestsArray)`**
 ```
 def `removeDeletedTestReferenced(deletedTestsArray)`
 \\ Removes references to tests files that have been deleted
