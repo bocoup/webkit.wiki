@@ -49,26 +49,25 @@ Note: this should fit in with the coalescing algorithm
 
 
 
-| Scenerio                                        | TestHarness Test                                          | Ref                                                           |
-|-------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------|
-| New TestFile (Pass)                             | createASnapshot(example.html)                             | No Action                                                     |
-| New TestFile (Fails)                            | createASnapshot(example.html)                             | updateTestExpectationFile(example.html, ImageOnlyFailure), 🐞 |
-| New Test (Timeout)                              | updateTestExpectationFile(example.html, Timeout), 🐞      | updateTestExpectationFile(example.html, Timeout), 🐞          |
-| New Test (Crash)                                | updateTestExpectationFile(example.html, Crash), 🐞        | updateTestExpectationFile(example.html, Crash), 🐞            |
-| New Test (Flaky)                                | updateTestExpectationFile(example.html, Pass Failure), 🐞 | updateTestExpectationFile(example.html, Pass Failure), 🐞     |
-| New Test (unique output)                        | updateTestExpectationFile(example.html, Failure), 🐞      | updateTestExpectationFile(example.html, Failure), 🐞          |
-| Existing fails ∵ non breaking dependency change | createASnapshot(example.html)                             | updateTestExpectationFile(example.html, ImageOnlyFailure), 🐞 |
-| Existing fails ∵ new passing assertions added   | createASnapshot(example.html)                             | updateTestExpectationFile(example.html, ImageOnlyFailure), 🐞 |
-| Existing fails ∵ old assertions removed         | createASnapshot(example.html)                             | updateTestExpectationFile(example.html, ImageOnlyFailure), 🐞 |
-| Existing fails ∵ assertion text changed         | createASnapshot(example.html)                             | updateTestExpectationFile(example.html, ImageOnlyFailure), 🐞 |
-| Existing fails ∵ unique output                  | updateTestExpectationFile(example.html, Failure), 🐞      | updateTestExpectationFile(example.html, Failure), 🐞          |
-| An existing test file which has been renamed    | updateRenamedTests(old-name.html)                         | updateRenamedTests(old-name.html)                             |
-| Expected to fail, but passed                    | removeTestExpectationReference(example.html)              | removeTestExpectationReference(example.html)                  |
-| Expected to crash, but passed                   | removeTestExpectationReference(example.html)              | removeTestExpectationReference(example.html)                  |
-| Expected to Timeout, but passed:                | removeTestExpectationReference(example.html)              | removeTestExpectationReference(example.html)                  |
-| Expected to ImageOnlyFailure, but passed:       | N/A                                                       | removeTestExpectationReference(example.html)                  |
-| Existing TestFile is delete                     | removeDeletedTestResources(example.html)                  | removeDeletedTestResources(example.html)                      |
-
+| Scenerio                                        | TestHarness Test                             | Ref                                                  |
+|-------------------------------------------------|----------------------------------------------|------------------------------------------------------|
+| New TestFile (Pass)                             | record snapshot, flaky check                 | No Action                                            |
+| New TestFile (Fails)                            | record snapshot, flaky check                 | update TestExpeactions [ ImageOnlyFailure ], 🐞      |
+| New Test (Timeout)                              | update TestExpectations [ Timeout ], 🐞      | update TestExpectations [ Timeout ], 🐞              |
+| New Test (Crash)                                | update TestExpectations [ Crash ], 🐞        | update TestExpectations [ Crash ], 🐞                |
+| New Test (Flaky)                                | update TestExpectations [ Pass Failure ], 🐞 | update TestExpectations [ Pass Failure ], 🐞         |
+| New Test (unique output)                        | update TestExpectations [ Failure ], 🐞      | update TestExpectations [ Failure ], 🐞              |
+| Existing fails ∵ non breaking dependency change | record snapshot, flaky check                 | update TestExpectations [ ImageOnlyFailure ], 🐞     |
+| Existing fails ∵ new passing assertions added   | record snapshot, flaky check                 | update TestExpectations [ ImageOnlyFailure ], 🐞     |
+| Existing fails ∵ old assertions removed         | record snapshot, flaky check                 | update TestExpectations [ ImageOnlyFailure ], 🐞     |
+| Existing fails ∵ assertion text changed         | record snapshot, flaky check                 | update TestExpectations [ ImageOnlyFailure ], 🐞     |
+| Existing fails ∵ unique output                  | update TestExpectations [ Failure ], 🐞      | update TestExpectations [ Failure ], 🐞              |
+| An existing test file which has been renamed    | rename logic runs before test status id      | rename logic runs before test status id              |
+| Expected to fail, but passed                    | Update TestExpectations, remove [ Failure ]  | Update TestExpectations, remove [ Failure ]          |
+| Expected to crash, but passed                   | Update TestExpectations, remove [ Crash ]    | Update TestExpectations, remove [ Crash ]            |
+| Expected to Timeout, but passed:                | Update TestExpectations, remove [ Timeout ]  | Update TestExpectations, remove [ Timeout ]          |
+| Expected to ImageOnlyFailure, but passed:       | N/A                                          | Update TestExpectations, remove [ ImageOnlyFailure ] |
+| Existing TestFile is delete                     | update TestExpectations, remove filename     | update TestExpectations, remove filename             |
 
 Note: web driver tests are not imported.
 
