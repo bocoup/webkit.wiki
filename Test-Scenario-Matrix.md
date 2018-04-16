@@ -14,6 +14,7 @@ function updateTestExpectationFile(testFilePath, status, buzillaId)
 // Needs to reference bugzilla id for tests if possible
 
 ```
+```
 function updateSnapshot(testFilePath, status)
 ```
 
@@ -40,7 +41,7 @@ Tests which are flaky
 Tests which timeout
 Note: this should fit in with the colacing algorithm
 
-New Scripts
+### New Scripts
 Create an issue in Bugzilla with supplied input and flags/labels (maybe not new?)
 Rerun failed tests X number of times, and then use the Failure detection algorithm to should determine next steps.  
 Scripts Change
