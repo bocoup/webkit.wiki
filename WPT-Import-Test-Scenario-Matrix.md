@@ -47,12 +47,17 @@ Before merging in changes, we need should do a diff analysis of the rename files
 - Tests which timeout
 Note: this should fit in with the coalescing algorithm
 
+Legend
+- "record snapshot" regenerate new `-expected.txt` file using the --reset-results flag in `run-webkit-tests`
+- "update TestExpectations" updates the LayoutTests/TestExpectations (or platform specific file) with a new entry for the failing test or removes an entry for a deleted or now passing test
+- "🐞" opens a bugzilla issue for a failing test (similar failing tests may be coalesced into 1 bugzilla issue)
+
 
 
 | Scenerio                                        | TestHarness Test                             | Ref                                                  |
 |-------------------------------------------------|----------------------------------------------|------------------------------------------------------|
 | New TestFile (Pass)                             | record snapshot                              | No Action                                            |
-| New TestFile (Fails)                            | record snapshot                              | update TestExpeactions [ ImageOnlyFailure ], 🐞      |
+| New TestFile (Fails)                            | record snapshot                              | update TestExpectations [ ImageOnlyFailure ], 🐞      |
 | New Test (Timeout)                              | update TestExpectations [ Timeout ], 🐞      | update TestExpectations [ Timeout ], 🐞              |
 | New Test (Crash)                                | update TestExpectations [ Crash ], 🐞        | update TestExpectations [ Crash ], 🐞                |
 | New Test (Flaky)                                | update TestExpectations [ Pass Failure ], 🐞 | update TestExpectations [ Pass Failure ], 🐞         |
