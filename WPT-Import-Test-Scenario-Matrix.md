@@ -23,10 +23,14 @@ Walk through the test changes and triggers the correct action based on the test 
 ```
 - Removes references to tests files that have been deleted
 - Removes references to all tests resouces such as snapshot file `.html` file, a reference in test expectation file 
-
 ```
 
-**def `updateReanmedTests(GitdiffList)`**
+**def removeTestExpectationReference(testFilePath)**
+```
+- Removed reference for test from test expectation file
+- Note: this is applicable when tests from flaky, or failing to passing
+```
+**def `updateRenamedTests(GitdiffList)`**
 ```
 Before merging in changes, we need should do a diff analysis of the rename files, and handle it with the following steps before following the new SOP for updating tests:
 - We rename and mv the snapshot file
