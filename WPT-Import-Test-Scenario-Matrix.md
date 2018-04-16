@@ -50,7 +50,7 @@ Note: this should fit in with the coalescing algorithm
 
 
 | Scenerio                                        | TestHarness Test                             | Ref                                                  |
-|-------------------------------------------------+----------------------------------------------+------------------------------------------------------|
+|-------------------------------------------------|----------------------------------------------|------------------------------------------------------|
 | New TestFile (Pass)                             | record snapshot                              | No Action                                            |
 | New TestFile (Fails)                            | record snapshot                              | update TestExpeactions [ ImageOnlyFailure ], 🐞      |
 | New Test (Timeout)                              | update TestExpectations [ Timeout ], 🐞      | update TestExpectations [ Timeout ], 🐞              |
