@@ -1,11 +1,6 @@
 ## Psuedo Code Algorithms
 Walk through the test changes and triggers the correct action based on the test result status
 
-**def `CoalescingTests(newFailingTests)`**
-```
-- Identify similar tests based on their directory structure so they can all share a Bugzilla issue.
-```
-
 **def `updateTestExpectationFile(testFilePath, status, buzillaId=None)`**
 ```
 - Add/Update the test expectation file without duplicating entries
@@ -70,3 +65,10 @@ Note: this should fit in with the coalescing algorithm
 Note: web driver tests are not imported.
 
 Note: we will do the flaky check for every test
+
+## General Supportive Import Alogrithms
+
+**def `CoalescingTests(newFailingTests)`**
+```
+- Identify similar tests based on their directory structure so they can all share a Bugzilla issue.
+```
