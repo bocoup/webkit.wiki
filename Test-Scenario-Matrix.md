@@ -1,9 +1,10 @@
 ## Psuedo Code Algorithms for Import Test Scenarios Matrix
 Walk through the test changes and triggers the correct action based on the test result status
 
+**function `CoalescingTests(newFailingTests)`**
 ```
-// Identify similar tests based on their directory structure so they can all share a bugzilla issue.
-function CoalescingTests(newFailingTests)
+Identify similar tests based on their directory structure
+so they can all share a bugzilla issue.
 ```
 
 **function updateTestExpectationFile(testFilePath, status, buzillaId)**
