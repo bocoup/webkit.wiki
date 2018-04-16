@@ -12,11 +12,13 @@ Walk through the test changes and triggers the correct action based on the test 
 
 **def `updateSnapshot(testFilePath)`**
 ```
-- Add/Update the test snapshot file without duplicating entries
-- If a file is already referenced with a different status the existing reference should be updated
-- Should append and not overwrite the file 
+- Update the snapshot to override the existing snapshot 
 ```
 
+**def `createASnapshot(testFilePath)`**
+```
+- Create the snapshot to for the referenced tes
+```
 **def `removeDeletedTestReferenced(deletedTestsArray)`**
 ```
 def `removeDeletedTestReferenced(deletedTestsArray)`
