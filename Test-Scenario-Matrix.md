@@ -3,7 +3,7 @@ Walk through the test changes and triggers the correct action based on the test 
 
 **def `CoalescingTests(newFailingTests)`**
 ```
-- Identify similar tests based on their directory structure so they can all share a bugzilla issue.
+- Identify similar tests based on their directory structure so they can all share a Bugzilla issue.
 ```
 
 **def `updateTestExpectationFile(testFilePath, status, buzillaId=None)`**
@@ -11,13 +11,13 @@ Walk through the test changes and triggers the correct action based on the test 
 - Add/Update the test expectation file without duplicating entries
 - If a file is already referenced with a different status the existing reference should be updated
 - Should append and not overwrite the file 
-- Should also update with the bugzilla id (if applicable)
+- Should also update with the Bugzilla id (if applicable)
 
 ```
 
 **def `updateSnapshot(testFilePath, status)`**
 ```
-- Add/Update the snapfile file without duplicating entries
+- Add/Update the test snapshot file without duplicating entries
 - If a file is already referenced with a different status the existing reference should be updated
 - Should append and not overwrite the file 
 ```
@@ -25,12 +25,12 @@ Walk through the test changes and triggers the correct action based on the test 
 **def `removeDeletedTestReferenced(deletedTestsArray)`**
 ```
 def `removeDeletedTestReferenced(deletedTestsArray)`
-\\ Removes references to tests files that have been deleted
+- Removes references to tests files that have been deleted
 ```
 
 ```
 def `handleReanmedFiles()`
-Before merging in changes, we need should do an diff analysis of the rename files, and handle it with the follow steps before following the new SOP for updating tests:
+Before merging in changes, we need should do a diff analysis of the rename files, and handle it with the following steps before following the new SOP for updating tests:
 We rename and mv the snapshot file
 We rename and mv the .html file if applicable
 If there is a reference to the test in the expectation block, we update that. 
@@ -38,8 +38,8 @@ If there is a reference to the test in the expectation block, we update that.
 
 
 ### Categorizing Test Failures
-- Failure Types: (should there own labels in bugzilla) 
-- Tests always fail for same reason
+- Failure Types: (should there own labels in Bugzilla) 
+- Tests always fail for the same reason
 - Tests always fail for diff  reason ex: blob:// urls in console 
 - Tests which crash
 - Tests which are flaky
@@ -53,8 +53,6 @@ Scripts Change
 Update snapshot generator to recognize Timeout failures (Low priority, and maybe tough sell?)
 
 
-Note webdriver tests are not imported.
-Note we will do the flaky check for every test
 
 
 | Scenerio                                        | TestHarness Test                             | Ref                                                  |
@@ -76,3 +74,6 @@ Note we will do the flaky check for every test
 | Expected to Timeout, but passed:                | Update TestExpectations, remove [ Timeout ]  | Update TestExpectations, remove [ Timeout ]          |
 | Expected to ImageOnlyFailure, but passed:       | N/A                                          | Update TestExpectations, remove [ ImageOnlyFailure ] |
 | Existing TestFile is delete                     | update TestExpectations, remove filename     | update TestExpectations, remove filename             |
+
+Note: web driver tests are not imported.
+Note: we will do the flaky check for every test
