@@ -21,7 +21,6 @@ Walk through the test changes and triggers the correct action based on the test 
 ```
 **def `removeDeletedTestResources(deletedTestsArray)`**
 ```
-def `removeDeletedTestReferenced(deletedTestsArray)`
 - Removes references to tests files that have been deleted
 - Removes references to all tests resouces such as snapshot file, `.html` file, reference in test expectation files
 
