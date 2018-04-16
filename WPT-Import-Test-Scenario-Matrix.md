@@ -68,4 +68,5 @@ Note: this should fit in with the coalescing algorithm
 | Existing TestFile is delete                     | update TestExpectations, remove filename     | update TestExpectations, remove filename             |
 
 Note: web driver tests are not imported.
+
 Note: we will do the flaky check for every test
