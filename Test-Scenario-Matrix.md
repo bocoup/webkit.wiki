@@ -33,12 +33,12 @@ If there is a reference to the test in the expectation block, we update that.
 
 
 ### Categorizing Test Failures
-Failure Types: (should there own labels in bugzilla) 
-Tests always fail for same reason
-Tests always fail for diff  reason ex: blob:// urls in console 
-Tests which crash
-Tests which are flaky
-Tests which timeout
+- Failure Types: (should there own labels in bugzilla) 
+- Tests always fail for same reason
+- Tests always fail for diff  reason ex: blob:// urls in console 
+- Tests which crash
+- Tests which are flaky
+- Tests which timeout
 Note: this should fit in with the colacing algorithm
 
 ### New Scripts
