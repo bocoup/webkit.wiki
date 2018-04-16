@@ -1,4 +1,4 @@
-## Psuedo Code Algorithms for Import Test Scenarios Matrix
+## Psuedo Code Algorithms
 Walk through the test changes and triggers the correct action based on the test result status
 
 **def `CoalescingTests(newFailingTests)`**
@@ -28,30 +28,22 @@ def `removeDeletedTestReferenced(deletedTestsArray)`
 - Removes references to tests files that have been deleted
 ```
 
+**def `handleReanmedFiles(GitdiffList)`**
 ```
-def `handleReanmedFiles()`
 Before merging in changes, we need should do a diff analysis of the rename files, and handle it with the following steps before following the new SOP for updating tests:
-We rename and mv the snapshot file
-We rename and mv the .html file if applicable
-If there is a reference to the test in the expectation block, we update that. 
+- We rename and mv the snapshot file
+- We rename and mv the .html file if applicable
+- If there is a reference to the test in the expectation block, we update that. 
 ```
-
 
 ### Categorizing Test Failures
 - Failure Types: (should there own labels in Bugzilla) 
 - Tests always fail for the same reason
-- Tests always fail for diff  reason ex: blob:// urls in console 
+- Tests always fail for diff  reason ex: blob:// URLs in the console 
 - Tests which crash
 - Tests which are flaky
 - Tests which timeout
-Note: this should fit in with the colacing algorithm
-
-### New Scripts
-Create an issue in Bugzilla with supplied input and flags/labels (maybe not new?)
-Rerun failed tests X number of times, and then use the Failure detection algorithm to should determine next steps.  
-Scripts Change
-Update snapshot generator to recognize Timeout failures (Low priority, and maybe tough sell?)
-
+Note: this should fit in with the coalescing algorithm
 
 
 
