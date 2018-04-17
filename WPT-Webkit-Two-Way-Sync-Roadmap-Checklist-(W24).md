@@ -70,10 +70,10 @@ Can attempt to automate this with a flag
 # Export Checklist
 
 ## EWS Export Script
-- [ ] Detect web-platform-test change when uploading a patch
-- [ ] Detect web-platform-test change in a bugzilla patch
-- [ ] Open pr on github with "do not merge yet" label
-- [ ] Update bugzilla with a link to the new pr
+- [ ] [#135](https://github.com/bocoup/webkit/issues/135) Detect web-platform-test change when uploading a patch
+- [ ] [#136](https://github.com/bocoup/webkit/issues/136) Detect web-platform-test change in a bugzilla patch
+- [ ] [#137](https://github.com/bocoup/webkit/issues/137) Open pr on github with "do not merge yet" label
+- [ ] [#138](https://github.com/bocoup/webkit/issues/138) Update bugzilla with a link to the new pr
 
 
 ## Github watcher script
