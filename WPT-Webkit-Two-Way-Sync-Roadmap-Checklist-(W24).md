@@ -1,21 +1,16 @@
 # Import Checklist
 
-
 ## Testing Infrastructure
 - [ ] curate fork of webkit and web-platform-test with test that map to each of our test-scenarios
 - [ ] create user account for bot?
 - [ ] create org for our testing fork of webkit and web-platform-test 
 
-
 ## Importing From WPT
 - [ ] hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames [#139](https://github.com/bocoup/webkit/issues/139)
 - [ ] Store sha somewhere for post import revision update [#140](https://github.com/bocoup/webkit/issues/140)
 
- 
 ## Running Tests Getting Results Output
 - [ ]  hooking into existing import script to rerun all tests, and new tests 10 times (parametrize that number)
-- [ ]  TODO get list from Youenn on running tests 
-
 
 ## Updating Test Files Based on Outcomes
 **[See full Test Scenarios Matrix here](https://github.com/bocoup/webkit/wiki/WPT-Import-Test-Scenario-Matrix)**
@@ -59,10 +54,6 @@ Can attempt to automate this with a flag
 - [ ] Preserve changes in webkit that have not landed upstream in web-platform-tests
 
 
-
-
-
-
 # Export Checklist
 
 ## EWS Export Script
@@ -70,7 +61,6 @@ Can attempt to automate this with a flag
 - [ ] [#136](https://github.com/bocoup/webkit/issues/136) Detect web-platform-test change in a bugzilla patch
 - [ ] [#137](https://github.com/bocoup/webkit/issues/137) Open pr on github with "do not merge yet" label
 - [ ] [#138](https://github.com/bocoup/webkit/issues/138) Update bugzilla with a link to the new pr
-
 
 ## Github watcher script
 - [ ] Pull down a list off all open pull requests wiyth the "webkit-export" label and from a specific user
@@ -86,6 +76,6 @@ Can attempt to automate this with a flag
 - [ ] Update EWS scripts to run automatic exporter
 - [ ] Cron job to integrate github watcher script
 
-## Need confirmation from WebKit team
+# Need confirmation from WebKit team
 - [ ] New bugzilla labels/keywords to support WPT export types
 - [ ] Build instructions for various platforms
