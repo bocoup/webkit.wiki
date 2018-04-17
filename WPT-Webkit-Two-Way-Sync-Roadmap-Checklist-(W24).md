@@ -8,11 +8,7 @@
 
 
 ## Importing From WPT
-- [ ] hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames
-* Preserve renames of test files by also renaming the following files (Not implemented) using list in step 3a (above)
-* Any references to the test file in LayoutTests/TestExpectations
-* Any -expected.txt snapshots
-* Any stub .html files 
+- [ ] hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames [#139](https://github.com/bocoup/webkit/issues/139)
 - [ ] Store sha somewhere for post import revision update 
 
  
