@@ -3,6 +3,63 @@
 
 ### Import
 
-# Importing & Running Tests 
-- [ ]  hook ing 
-# Test Outcome Scenerios 
+
+## Testing Infrastructure
+- [ ] curate fork of webkit and web-platform-test with test that map to each of our test-scenarios
+- [ ] create user account for bot?
+- [ ] create org for our testing fork of webkit and web-platform-test 
+
+
+## Importing From WPT
+- [ ] hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames
+Preserve renames of test files by also renaming the following files (Not implemented) using list in step 3a (above)
+Any references to the test file in LayoutTests/TestExpectations
+ Any -expected.txt snapshots
+Any stub .html files 
+[ ] Store sha somewhere for post import revision update 
+
+ 
+## Running Tests Getting Results Output
+- [ ]  hooking into existing import script to rerun all tests, and new tests 10 times (parametrize that number)
+- [ ]  TODO get list from Youenn on running tests 
+
+
+## Updating Test Files Based on Outcomes
+**See full Test Scenarios Matrix here()**
+ - [ ]  1 New TestFile (Pass)
+ - [ ]  2 New TestFile (Fails)
+ - [ ]  3 New Test (Timeout)
+ - [ ]  4 New Test (Crash)
+ - [ ]  5 New Test (Flaky)
+ - [ ]  6 New Test (unique output)
+ - [ ]  7 Existing fails ∵ non breaking dependency change
+ - [ ]  8 Existing fails ∵ new passing assertions added
+ - [ ]  9 Existing fails ∵ old assertions removed
+ - [ ] 10 Existing fails ∵ assertion text changed
+ - [ ] 11 Existing fails ∵ unique output
+ - [ ] 12 Existing test (Timeout)
+ - [ ] 13 Existing test (Crash)
+ - [ ] 14 Existing test (Flaky)
+ - [ ] 15 An existing test file which has been renamed
+ - [ ] 16 Expected to fail, but passed
+ - [ ] 17 Expected to crash, but passed
+ - [ ] 18 Expected to Timeout, but passed
+ - [ ] 19 Expected to ImageOnlyFailure, but passed
+ - [ ] 20 Existing TestFile is delete
+
+## Post Import Tasks
+[ ] Write a script the update the saved sha to update the revision in [TestRepositories](https://github.com/WebKit/webkit/blob/master/LayoutTests/imported/w3c/resources/TestRepositories#L5)
+[ ] upload patch to bugzilla
+Who should be auto reviewer, etc? 
+Look into creating a change log report
+Tests added, removed, etc.. 
+
+## Non-MVP **Import** Backlog
+
+[ ] Support mac-wk1 platform, windows, linux, ios-simulator-wk2, etc
+[ ] setup cron job to automate
+[ ] create bugzilla issues for failing scenarios listed in matrix
+Create/update bugzilla issues for failing tests that are added to LayoutTests/TestExpectations 
+Youenn: May be left manual for now, 
+It might be easier to spit out something for folks to manually add to test expectation
+Can attempt to automate this with a flag
