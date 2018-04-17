@@ -60,3 +60,26 @@ Tests added, removed, etc..
 Youenn: May be left manual for now, 
 It might be easier to spit out something for folks to manually add to test expectation
 Can attempt to automate this with a flag
+
+
+
+
+
+
+# Export Checklist
+
+## EWS Script
+- [ ] Detech web-platform-test change in a bugzilla patch
+- [ ] Open pr on github with "do not merge yet" label
+- [ ] Update bugzilla with a link to the new pr
+
+
+## Github watcher script
+- [ ] Pull down a list off all open pull requests wiyth the "webkit-export" label and from a specific user
+- [ ] Detect changes that have not already been addressed
+- [ ] Detech a pr has been updated with changes requested via github review and update bugzilla
+- [ ] Detect a pr has been updated with a failing travis build and update bugzilla
+- [ ] Detect a pr has been updated with a passing travis build and update bugzilla
+- [ ] Detect a pr has been updated with a merge conflict and update bugzilla
+- [ ] Detect a pr has been updated with an approved pr and update bugzilla
+- [ ] Merge pr on github after it has been landed on bugzilla
