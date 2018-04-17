@@ -1,7 +1,4 @@
-## Two Way Sync Roadmap Checklist 
-
-
-### Import
+# Import Checklist
 
 
 ## Testing Infrastructure
