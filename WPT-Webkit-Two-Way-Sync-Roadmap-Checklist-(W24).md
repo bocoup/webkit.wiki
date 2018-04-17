@@ -37,10 +37,7 @@
 
 ## Post Import Tasks
 - [ ] Write a script the update the saved sha to update the revision in [TestRepositories](https://github.com/WebKit/webkit/blob/master/LayoutTests/imported/w3c/resources/TestRepositories#L5)
-- [ ] upload patch to bugzilla
-Who should be auto reviewer, etc? 
-Look into creating a change log report
-Tests added, removed, etc.. 
+- [ ] upload patch to Bugzilla with attached metadata, report and prefilled options
 
 ## Non-MVP **Import** Backlog
 
