@@ -22,7 +22,7 @@
 
 
 ## Updating Test Files Based on Outcomes
-**See full Test Scenarios Matrix here()**
+**[See full Test Scenarios Matrix here](https://github.com/bocoup/webkit/wiki/WPT-Import-Test-Scenario-Matrix)**
  - [ ]  1 New TestFile (Pass)
  - [ ]  2 New TestFile (Fails)
  - [ ]  3 New Test (Timeout)
@@ -45,18 +45,18 @@
  - [ ] 20 Existing TestFile is delete
 
 ## Post Import Tasks
-[ ] Write a script the update the saved sha to update the revision in [TestRepositories](https://github.com/WebKit/webkit/blob/master/LayoutTests/imported/w3c/resources/TestRepositories#L5)
-[ ] upload patch to bugzilla
+- [ ] Write a script the update the saved sha to update the revision in [TestRepositories](https://github.com/WebKit/webkit/blob/master/LayoutTests/imported/w3c/resources/TestRepositories#L5)
+- [ ] upload patch to bugzilla
 Who should be auto reviewer, etc? 
 Look into creating a change log report
 Tests added, removed, etc.. 
 
 ## Non-MVP **Import** Backlog
 
-[ ] Support mac-wk1 platform, windows, linux, ios-simulator-wk2, etc
-[ ] setup cron job to automate
-[ ] create bugzilla issues for failing scenarios listed in matrix
-Create/update bugzilla issues for failing tests that are added to LayoutTests/TestExpectations 
+- [ ] Support mac-wk1 platform, windows, linux, ios-simulator-wk2, etc
+- [ ] setup cron job to automate
+- [ ] create bugzilla issues for failing scenarios listed in matrix
+- Create/update bugzilla issues for failing tests that are added to LayoutTests/TestExpectations 
 Youenn: May be left manual for now, 
 It might be easier to spit out something for folks to manually add to test expectation
 Can attempt to automate this with a flag
