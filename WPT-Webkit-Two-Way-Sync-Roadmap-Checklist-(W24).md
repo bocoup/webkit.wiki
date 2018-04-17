@@ -6,11 +6,11 @@
 - [ ] [#133](https://github.com/bocoup/webkit/issues/133)create org for our testing fork of webkit and web-platform-test
 
 ## Importing From WPT
-- [ ] hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames [#139](https://github.com/bocoup/webkit/issues/139)
-- [ ] Store sha somewhere for post import revision update [#140](https://github.com/bocoup/webkit/issues/140)
+- [ ] [#139](https://github.com/bocoup/webkit/issues/139) hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames
+- [ ] [#140](https://github.com/bocoup/webkit/issues/140) Store sha somewhere for post import revision update
 
 ## Running Tests Getting Results Output
-- [ ]  hooking into existing import script to rerun all tests, and new tests 10 times (parametrize that number)
+- [ ] [#142](https://github.com/bocoup/webkit/issues/142) hooking into existing import script to rerun all tests, and new tests 10 times (parametrize that number)
 
 ## Updating Test Files Based on Outcomes
 **[See full Test Scenarios Matrix here](https://github.com/bocoup/webkit/wiki/WPT-Import-Test-Scenario-Matrix)**
