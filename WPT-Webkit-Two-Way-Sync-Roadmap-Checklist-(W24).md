@@ -63,8 +63,8 @@ Can attempt to automate this with a flag
 - [ ] [#138](https://github.com/bocoup/webkit/issues/138) Update bugzilla with a link to the new pr
 
 ## Github watcher script
-- [ ] Pull down a list off all open pull requests wiyth the "webkit-export" label and from a specific user
-- [ ] Detect changes that have not already been addressed
+- [ ] [#141](https://github.com/bocoup/webkit/issues/141) Pull down a list off all open pull requests wiyth the "webkit-export" label and from a specific user
+- [ ] [#143](https://github.com/bocoup/webkit/issues/143) Detect changes that have not already been addressed
 - [ ] Detech a pr has been updated with changes requested via github review and update bugzilla
 - [ ] Detect a pr has been updated with a failing travis build and update bugzilla
 - [ ] Detect a pr has been updated with a passing travis build and update bugzilla
