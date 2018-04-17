@@ -86,6 +86,6 @@ Can attempt to automate this with a flag
 - [ ] Detect a pr has been updated with an approved pr and update bugzilla
 - [ ] Merge pr on github after it has been landed on bugzilla
 
-## Non-MVP **Import** Backlog
+## Non-MVP **Export** Backlog
 - [ ] Update EWS scripts to run automatic exporter
 - [ ] Cron job to integrate github watcher script
