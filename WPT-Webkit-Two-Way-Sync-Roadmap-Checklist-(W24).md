@@ -89,3 +89,7 @@ Can attempt to automate this with a flag
 ## Non-MVP **Export** Backlog
 - [ ] Update EWS scripts to run automatic exporter
 - [ ] Cron job to integrate github watcher script
+
+## Need confirmation from WebKit team
+- [ ] New bugzilla labels/keywords to support WPT export types
+- [ ] Build instructions for various platforms
