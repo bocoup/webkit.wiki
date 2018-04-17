@@ -5,7 +5,7 @@
 
 
 |  # | Scenario                                        | TestHarness Test                                            | Ref                                                        |
-|----+-------------------------------------------------+-------------------------------------------------------------+------------------------------------------------------------|
+|----|-------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------|
 |  1 | New TestFile (Pass)                             | record snapshot                                             | No Action                                                  |
 |  2 | New TestFile (Fails)                            | record snapshot                                             | update TestExpectations [ ImageOnlyFailure ], 🐞           |
 |  3 | New Test (Timeout)                              | update TestExpectations [ Skip ], 🐞                        | update TestExpectations [ Skip ], 🐞                       |
