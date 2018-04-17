@@ -9,7 +9,7 @@
 
 ## Importing From WPT
 - [ ] hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames [#139](https://github.com/bocoup/webkit/issues/139)
-- [ ] Store sha somewhere for post import revision update 
+- [ ] Store sha somewhere for post import revision update [#140](https://github.com/bocoup/webkit/issues/140)
 
  
 ## Running Tests Getting Results Output
