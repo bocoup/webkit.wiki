@@ -70,7 +70,8 @@ Can attempt to automate this with a flag
 # Export Checklist
 
 ## EWS Script
-- [ ] Detech web-platform-test change in a bugzilla patch
+- [ ] Detect web-platform-test change when uploading a patch
+- [ ] Detect web-platform-test change in a bugzilla patch
 - [ ] Open pr on github with "do not merge yet" label
 - [ ] Update bugzilla with a link to the new pr
 
