@@ -60,6 +60,7 @@ Tests added, removed, etc..
 Youenn: May be left manual for now, 
 It might be easier to spit out something for folks to manually add to test expectation
 Can attempt to automate this with a flag
+- [ ] Preserve changes in webkit that have not landed upstream in web-platform-tests
 
 
 
@@ -83,3 +84,7 @@ Can attempt to automate this with a flag
 - [ ] Detect a pr has been updated with a merge conflict and update bugzilla
 - [ ] Detect a pr has been updated with an approved pr and update bugzilla
 - [ ] Merge pr on github after it has been landed on bugzilla
+
+## Non-MVP **Import** Backlog
+- [ ] Update EWS scripts to run automatic exporter
+- [ ] Cron job to integrate github watcher script
