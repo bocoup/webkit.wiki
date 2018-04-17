@@ -4,26 +4,28 @@
 - "🐞" opens a bugzilla issue for a failing test (similar failing tests may be coalesced into 1 bugzilla issue)
 
 
-
-| Scenerio                                        | TestHarness Test                             | Ref                                                  |
-|-------------------------------------------------|----------------------------------------------|------------------------------------------------------|
-| New TestFile (Pass)                             | record snapshot                              | No Action                                            |
-| New TestFile (Fails)                            | record snapshot                              | update TestExpectations [ ImageOnlyFailure ], 🐞      |
-| New Test (Timeout)                              | update TestExpectations [ Timeout ], 🐞      | update TestExpectations [ Timeout ], 🐞              |
-| New Test (Crash)                                | update TestExpectations [ Crash ], 🐞        | update TestExpectations [ Crash ], 🐞                |
-| New Test (Flaky)                                | update TestExpectations [ Pass Failure ], 🐞 | update TestExpectations [ Pass Failure ], 🐞         |
-| New Test (unique output)                        | update TestExpectations [ Failure ], 🐞      | update TestExpectations [ Failure ], 🐞              |
-| Existing fails ∵ non breaking dependency change | record snapshot                              | update TestExpectations [ ImageOnlyFailure ], 🐞     |
-| Existing fails ∵ new passing assertions added   | record snapshot                              | update TestExpectations [ ImageOnlyFailure ], 🐞     |
-| Existing fails ∵ old assertions removed         | record snapshot                              | update TestExpectations [ ImageOnlyFailure ], 🐞     |
-| Existing fails ∵ assertion text changed         | record snapshot                              | update TestExpectations [ ImageOnlyFailure ], 🐞     |
-| Existing fails ∵ unique output                  | update TestExpectations [ Failure ], 🐞      | update TestExpectations [ Failure ], 🐞              |
-| An existing test file which has been renamed    | rename logic runs before test status id      | rename logic runs before test status id              |
-| Expected to fail, but passed                    | Update TestExpectations, remove [ Failure ]  | Update TestExpectations, remove [ Failure ]          |
-| Expected to crash, but passed                   | Update TestExpectations, remove [ Crash ]    | Update TestExpectations, remove [ Crash ]            |
-| Expected to Timeout, but passed:                | Update TestExpectations, remove [ Timeout ]  | Update TestExpectations, remove [ Timeout ]          |
-| Expected to ImageOnlyFailure, but passed:       | N/A                                          | Update TestExpectations, remove [ ImageOnlyFailure ] |
-| Existing TestFile is delete                     | update TestExpectations, remove filename     | update TestExpectations, remove filename             |
+|  # | Scenario                                        | TestHarness Test                                            | Ref                                                        |
+|----+-------------------------------------------------+-------------------------------------------------------------+------------------------------------------------------------|
+|  1 | New TestFile (Pass)                             | record snapshot                                             | No Action                                                  |
+|  2 | New TestFile (Fails)                            | record snapshot                                             | update TestExpectations [ ImageOnlyFailure ], 🐞           |
+|  3 | New Test (Timeout)                              | update TestExpectations [ Skip ], 🐞                        | update TestExpectations [ Skip ], 🐞                       |
+|  4 | New Test (Crash)                                | update TestExpectations [ Skip ], 🐞                        | update TestExpectations [ Skip ], 🐞                       |
+|  5 | New Test (Flaky)                                | update TestExpectations [ Pass Failure ], 🐞                | update TestExpectations [ Pass Failure ], 🐞               |
+|  6 | New Test (unique output)                        | update TestExpectations [ DumpJSConsoleLogInStdErr ], 🐞    | update TestExpectations [ Failure ], 🐞                    |
+|  7 | Existing fails ∵ non breaking dependency change | record snapshot                                             | update TestExpectations [ ImageOnlyFailure ], 🐞           |
+|  8 | Existing fails ∵ new passing assertions added   | record snapshot                                             | update TestExpectations [ ImageOnlyFailure ], 🐞           |
+|  9 | Existing fails ∵ old assertions removed         | record snapshot                                             | update TestExpectations [ ImageOnlyFailure ], 🐞           |
+| 10 | Existing fails ∵ assertion text changed         | record snapshot                                             | update TestExpectations [ ImageOnlyFailure ], 🐞           |
+| 11 | Existing fails ∵ unique output                  | update TestExpectations [ DumpJSConsoleLogInStdErr ], 🐞    | update TestExpectations [ Failure ], 🐞                    |
+| 12 | Existing test (Timeout)                         | update TestExpectations [ Skip ], 🐞                        | update TestExpectations [ Skip ], 🐞                       |
+| 13 | Existing test (Crash)                           | update TestExpectations [ Skip ], 🐞                        | update TestExpectations [ Skip ], 🐞                       |
+| 14 | Existing test (Flaky)                           | update TestExpectations [ Pass Failure ], 🐞                | update TestExpectations [ Pass Failure ], 🐞               |
+| 15 | An existing test file which has been renamed    | rename logic runs before test status id                     | rename logic runs before test status id                    |
+| 16 | Expected to fail, but passed                    | Update TestExpectations, remove [ Failure ]                 | Update TestExpectations, remove [ Failure ]                |
+| 17 | Expected to crash, but passed                   | Update TestExpectations, remove [ Crash ], (may be flaky)   | Update TestExpectations, remove [ Crash ], (may be flaky)  |
+| 18 | Expected to Timeout, but passed:                | Update TestExpectations, remove [ Timeout ], (may be flaky) | Update TestExpectations, remove [ Timeout ] (may be flaky) |
+| 19 | Expected to ImageOnlyFailure, but passed:       | N/A                                                         | Update TestExpectations, remove [ ImageOnlyFailure ]       |
+| 20 | Existing TestFile is delete                     | update TestExpectations, remove filename                    | update TestExpectations, remove filename                   |
 
 
 Note: web driver tests are not imported.
