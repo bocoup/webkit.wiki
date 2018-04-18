@@ -63,11 +63,11 @@ Can attempt to automate this with a flag
 - [ ] [#141](https://github.com/bocoup/webkit/issues/141) Pull down a list off all open pull requests wiyth the "webkit-export" label and from a specific user
 - [ ] [#143](https://github.com/bocoup/webkit/issues/143) Detect changes that have not already been addressed
 - [ ] [#167](https://github.com/bocoup/webkit/issues/167) Detect a pr has been updated with changes requested via github review and update bugzilla
-- [ ] Detect a pr has been updated with a failing travis build and update bugzilla
-- [ ] Detect a pr has been updated with a passing travis build and update bugzilla
-- [ ] Detect a pr has been updated with a merge conflict and update bugzilla
-- [ ] Detect a pr has been updated with an approved pr and update bugzilla
-- [ ] Merge pr on github after it has been landed on bugzilla
+- [ ] [#168](https://github.com/bocoup/webkit/issues/168) Detect a pr has been updated with a failing travis build and update bugzilla
+- [ ] [#169](https://github.com/bocoup/webkit/issues/169) Detect a pr has been updated with a passing travis build and update bugzilla
+- [ ] [#170](https://github.com/bocoup/webkit/issues/170) Detect a pr has been updated with a merge conflict and update bugzilla
+- [ ] [#171](https://github.com/bocoup/webkit/issues/171) Detect a pr has been updated with an approved pr and update bugzilla
+- [ ] [#172](https://github.com/bocoup/webkit/issues/172) Merge pr on github after it has been landed on bugzilla
 
 ## Non-MVP **Export** Backlog
 - [ ] Update EWS scripts to run automatic exporter
