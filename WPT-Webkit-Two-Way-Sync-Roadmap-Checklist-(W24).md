@@ -62,7 +62,7 @@ Can attempt to automate this with a flag
 ## Github watcher script
 - [ ] [#141](https://github.com/bocoup/webkit/issues/141) Pull down a list off all open pull requests wiyth the "webkit-export" label and from a specific user
 - [ ] [#143](https://github.com/bocoup/webkit/issues/143) Detect changes that have not already been addressed
-- [ ] Detech a pr has been updated with changes requested via github review and update bugzilla
+- [ ] [#167](https://github.com/bocoup/webkit/issues/167) Detect a pr has been updated with changes requested via github review and update bugzilla
 - [ ] Detect a pr has been updated with a failing travis build and update bugzilla
 - [ ] Detect a pr has been updated with a passing travis build and update bugzilla
 - [ ] Detect a pr has been updated with a merge conflict and update bugzilla
