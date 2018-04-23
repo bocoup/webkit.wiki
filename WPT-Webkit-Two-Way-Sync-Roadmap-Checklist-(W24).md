@@ -6,6 +6,7 @@
 - [x] [#59](https://github.com/bocoup/webkit/issues/59) Read Blink WPT Sync Workflow Document
 - [x] [#58](https://github.com/bocoup/webkit/issues/58) Deep dive into webkit / webplatform test repo 
 - [x] [#57](https://github.com/bocoup/webkit/issues/57) Setup and execute interview / talk session with Youenn
+- [x] [#67](https://github.com/bocoup/webkit/issues/67) Roadmap work for import/export of WPT
 
 
 
