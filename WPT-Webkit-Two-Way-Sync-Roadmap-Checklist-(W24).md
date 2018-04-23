@@ -3,7 +3,7 @@
 ## Testing Infrastructure
 - [ ] [#131](https://github.com/bocoup/webkit/issues/131) curate fork of webkit and web-platform-test with test that map to each of our test-scenarios
 - [ ] [#132](https://github.com/bocoup/webkit/issues/132) create user account for bot?
-- [ ] [#133](https://github.com/bocoup/webkit/issues/133)create org for our testing fork of webkit and web-platform-test
+- [ ] [#133](https://github.com/bocoup/webkit/issues/133) create org for our testing fork of webkit and web-platform-test
 
 ## Importing From WPT
 - [ ] [#139](https://github.com/bocoup/webkit/issues/139) hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames
