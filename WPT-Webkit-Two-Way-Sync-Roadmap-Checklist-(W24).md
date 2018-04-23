@@ -1,8 +1,8 @@
 # Import Checklist
 
 ## Discovery
-- [ ] [#84](https://github.com/bocoup/webkit/issues/84) Investigate using 'wpt serve' for WPT testing instead of custom webkit scripts [1d]
-- [ ] [#83](https://github.com/bocoup/webkit/issues/83) Refresh WPT tests
+- [x] [#84](https://github.com/bocoup/webkit/issues/84) Investigate using 'wpt serve' for WPT testing instead of custom webkit scripts [1d]
+- [x] [#83](https://github.com/bocoup/webkit/issues/83) Refresh WPT tests
 
 
 ## Testing Infrastructure
@@ -60,10 +60,9 @@ Can attempt to automate this with a flag
 # Export Checklist
 
 ## EWS Export Script
-- [ ] [#71](https://github.com/bocoup/webkit/issues/71) Lint WPT test changes
-- [ ] [#81](https://github.com/bocoup/webkit/issues/81) Do not export any removed/created *.worker.html or *.any.html or *.any.worker.html.
-- [ ] [#64](https://github.com/bocoup/webkit/issues/64) webkit test_exporter FIXME Add a label on github issues
-
+- [x] [#71](https://github.com/bocoup/webkit/issues/71) Lint WPT test changes
+- [x] [#81](https://github.com/bocoup/webkit/issues/81) Do not export any removed/created *.worker.html or *.any.html or *.any.worker.html.
+- [x] [#64](https://github.com/bocoup/webkit/issues/64) webkit test_exporter FIXME Add a label on github issues
 - [ ] [#135](https://github.com/bocoup/webkit/issues/135) Detect web-platform-test change when uploading a patch
 - [ ] [#136](https://github.com/bocoup/webkit/issues/136) Detect web-platform-test change in a bugzilla patch
 - [ ] [#137](https://github.com/bocoup/webkit/issues/137) Open pr on github with "do not merge yet" label
