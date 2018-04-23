@@ -17,6 +17,7 @@
 
 
 ## Importing From WPT
+- [ ] [#186](https://github.com/bocoup/webkit/issues/186) Create mechanism for handling parsing and updating snapshot and test expectation files
 - [ ] [#139](https://github.com/bocoup/webkit/issues/139) hooking into existing import script and after pulling the latest version of WPT, run a new algorithm to handle renames
 - [ ] [#140](https://github.com/bocoup/webkit/issues/140) Store sha somewhere for post import revision update
 
