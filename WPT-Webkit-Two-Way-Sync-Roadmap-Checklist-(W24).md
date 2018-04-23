@@ -27,7 +27,9 @@
 ## Updating Test Files Based on Outcomes
 - [ ] [#187](https://github.com/bocoup/webkit/issues/187) Create test scenario identifier
 - [ ] [#188](https://github.com/bocoup/webkit/issues/188) Implement test scenario update handler
+
 **[See full Test Scenarios Matrix here](https://github.com/bocoup/webkit/wiki/WPT-Import-Test-Scenario-Matrix)**
+
  - [ ]  1 New TestFile (Pass)
  - [ ]  2 New TestFile (Fails)
  - [ ]  3 New Test (Timeout)
