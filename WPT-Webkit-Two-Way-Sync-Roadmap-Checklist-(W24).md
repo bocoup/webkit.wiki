@@ -11,6 +11,8 @@
 
 
 ## Testing Infrastructure
+- [ ] [#101](https://github.com/bocoup/webkit/issues/101) automate fetching of build binaries for run webkit tests **(mac)**
+- [ ] [#103](https://github.com/bocoup/webkit/issues/103) automate fetching of build binaries for run webkit tests **(iOS)**
 - [ ] [#131](https://github.com/bocoup/webkit/issues/131) curate fork of webkit and web-platform-test with test that map to each of our test-scenarios
 - [ ] [#132](https://github.com/bocoup/webkit/issues/132) create user account for bot?
 - [ ] [#133](https://github.com/bocoup/webkit/issues/133) create org for our testing fork of webkit and web-platform-test
