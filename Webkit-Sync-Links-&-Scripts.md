@@ -37,3 +37,5 @@ Tools/Scripts/run-webkit-httpd
 ```
 
 
+### Open a pr exporting web-platform-test changes
+Tools/Scripts/export-w3c-test-changes -n joeymallone -t adec995b3f38e46a9c75c475fdafe30d08548b19 
