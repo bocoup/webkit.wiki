@@ -12,7 +12,7 @@
 
 ## Testing Infrastructure
 - [x] **`in review`** [#101](https://github.com/bocoup/webkit/issues/101) automate fetching of build binaries for run webkit tests **(mac)**
-- [x] **`in review`**  [#103] (https://github.com/bocoup/webkit/issues/103) automate fetching of build binaries for run webkit tests **(iOS)**
+- [x] **`in review`** [#103](https://github.com/bocoup/webkit/issues/103) automate fetching of build binaries for run webkit tests **(iOS)**
 - [ ] [#131](https://github.com/bocoup/webkit/issues/131) curate fork of webkit and web-platform-test with test that map to each of our test-scenarios
 - [ ] [#132](https://github.com/bocoup/webkit/issues/132) create user account for bot?
 - [ ] [#133](https://github.com/bocoup/webkit/issues/133) create org for our testing fork of webkit and web-platform-test
@@ -77,7 +77,7 @@ Can attempt to automate this with a flag
 - [x] [#81](https://github.com/bocoup/webkit/issues/81) Do not export any removed/created *.worker.html or *.any.html or *.any.worker.html.
 - [x] [#64](https://github.com/bocoup/webkit/issues/64) webkit test_exporter FIXME Add a label on github issues
 - [x] [#65](https://github.com/bocoup/webkit/issues/65) webkit test_exporter FIXME Update an existing pull request 
-- [x] **`in review`** [#85] (https://github.com/bocoup/webkit/issues/85) integration of wpt exporter in webkit-patch
+- [x] **`in review`** [#85](https://github.com/bocoup/webkit/issues/85) integration of wpt exporter in webkit-patch
 - [ ] [#135](https://github.com/bocoup/webkit/issues/135) Detect web-platform-test change when uploading a patch
 - [ ] [#136](https://github.com/bocoup/webkit/issues/136) Detect web-platform-test change in a bugzilla patch
 - [ ] [#137](https://github.com/bocoup/webkit/issues/137) Open pr on github with "do not merge yet" label
