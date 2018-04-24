@@ -1,5 +1,11 @@
 ## Running Tests 
 
+### Run with new download binaries flag (mac) 
+
+```
+Tools/Scripts/run-webkit-tests --release LayoutTests/imported/w3c/web-platform-tests/html/semantics/forms/the-input-element/number.html --download-build-binaries 230913
+```
+
 ### Run with new download binaries flag
 
 ```
