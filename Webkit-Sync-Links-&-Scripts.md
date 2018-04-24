@@ -12,3 +12,22 @@ Tools/Scripts/webkit-patch upload
 
 #### Patch Upload
 
+
+
+### Unit test python code
+```
+PYTHONPATH=./Tools/Scripts/  python -m unittest  webkitpy.w3c.test_importer_unittest
+```
+
+### Import web-platform-test changes
+```
+Tools/Scripts/import-w3c-tests # Checkouts at web-platform-tests sha from LayoutTests/imported/w3c/resources/TestRepositories 
+Tools/Scripts/import-w3c-tests -t # -t to get the HEAD of web-platform-tests
+```
+
+### Run http server (for debugging web-platform-tests)
+```
+Tools/Scripts/run-webkit-httpd
+```
+
+
