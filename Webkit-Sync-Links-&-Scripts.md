@@ -12,9 +12,14 @@ Tools/Scripts/run-webkit-tests --release LayoutTests/imported/w3c/web-platform-t
 Tools/Scripts/run-webkit-tests --debug --ios-simulator LayoutTests/imported/w3c/web-platform-tests/html/semantics/forms/the-input-element/number.html --download-build-binaries 230938
 ```
 
-### Unit test python code
+### Unit test python code (single file)
 ```
 PYTHONPATH=./Tools/Scripts/  python -m unittest  webkitpy.w3c.test_importer_unittest
+```
+
+### All webkitpy (just like on the EWS environment)
+```
+Tools/Scripts/webkit-patch --status-host=webkit-queues.webkit.org --bot-id=webkit-misc-webkitpy build-and-test --no-clean --no-update --test --non-interactive --build-style=release --group=webkitpy --port=mac
 ```
 
 ### Import web-platform-test changes
