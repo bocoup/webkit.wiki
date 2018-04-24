@@ -38,3 +38,8 @@ Tools/Scripts/export-w3c-test-changes -n joeymallone -t adec995b3f38e46a9c75c475
 ```
 Tools/Scripts/webkit-patch upload
 ```
+
+### Update test expectations using the failing EWS information
+```
+Tools/Scripts/update-test-expectations-from-bugzilla
+```
