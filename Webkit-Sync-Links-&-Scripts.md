@@ -1,24 +1,16 @@
 ## Running Tests 
 
-### Run with new download binaries flag (mac) 
+#### Run with new download binaries flag (mac) 
 
 ```
 Tools/Scripts/run-webkit-tests --release LayoutTests/imported/w3c/web-platform-tests/html/semantics/forms/the-input-element/number.html --download-build-binaries 230913
 ```
 
-### Run with new download binaries flag
+#### Run with new download binaries flag
 
 ```
 Tools/Scripts/run-webkit-tests --debug --ios-simulator LayoutTests/imported/w3c/web-platform-tests/html/semantics/forms/the-input-element/number.html --download-build-binaries 230938
 ```
-#### Patch Upload
-```
-Tools/Scripts/webkit-patch upload
-```
-
-#### Patch Upload
-
-
 
 ### Unit test python code
 ```
@@ -40,4 +32,9 @@ Tools/Scripts/run-webkit-httpd
 ### Open a pr exporting web-platform-test changes
 ```
 Tools/Scripts/export-w3c-test-changes -n joeymallone -t adec995b3f38e46a9c75c475fdafe30d08548b19 
+```
+
+#### Patch Upload to WebKit BugZilla
+```
+Tools/Scripts/webkit-patch upload
 ```
