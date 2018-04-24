@@ -24,6 +24,8 @@ Test files        | [184266: Update Test262 to April 6 version](https://bugs.web
 Test262 files bug | [184425: Fix errant Test262 files with CRLF to use LF](https://bugs.webkit.org/show_bug.cgi?id=184425) | Fixed
 Test262 Runner    | [184667: Git ignore the test262 results file](https://bugs.webkit.org/show_bug.cgi?id=184667) | Fixed
 Test262 Runner    | [184926: Auto save the results for Test262](https://bugs.webkit.org/show_bug.cgi?id=184926) | New
+Test262 Runner    | [184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | New
+Test262 Runner    | [184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | New
 
 ## BigInt specification proposal
 
