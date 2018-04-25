@@ -24,7 +24,7 @@ PYTHONPATH=./Tools/Scripts/  python -m unittest  webkitpy.w3c.test_importer_unit
 
 ### All webkitpy (just like on the EWS environment)
 ```
-Tools/Scripts/webkit-patch --status-host=webkit-queues.webkit.org --bot-id=webkit-misc-webkitpy build-and-test --no-clean --no-update --test --non-interactive --build-style=release --group=webkitpy --port=mac
+Tools/Scripts/test-webkitpy
 ```
 
 ### Import web-platform-test changes
