@@ -12,6 +12,11 @@ Tools/Scripts/run-webkit-tests --release LayoutTests/imported/w3c/web-platform-t
 Tools/Scripts/run-webkit-tests --debug --ios-simulator LayoutTests/imported/w3c/web-platform-tests/html/semantics/forms/the-input-element/number.html --download-build-binaries 230938
 ```
 
+#### Run all tests with a build from a specific directory
+```
+Tools/Scripts/run-webkit-tests --build-directory ~/Downloads/230993 --release --no-build  LayoutTests/imported/w3c/web-platform-tests
+```
+
 ### Unit test python code (single file)
 ```
 PYTHONPATH=./Tools/Scripts/  python -m unittest  webkitpy.w3c.test_importer_unittest
