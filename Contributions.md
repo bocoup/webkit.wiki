@@ -12,7 +12,9 @@ Patch | [184278: Resync idlharness web-platform-tests up to 94b33b573a069ae51701
 Patch | [184299: Sync 2dcontext, FileAPI, IndexedDB, background-fetch, credential-management, custom-elements, dom, encoding, and fetch web-platform-tests to 94b33b573a069ae5170104ca581a354a35762536](https://bugs.webkit.org/show_bug.cgi?id=184299) | Fixed
 Patch | [184333: sync remaining web-platform-tests to 94b33b573a069ae5170104ca581a354a35762536](https://bugs.webkit.org/show_bug.cgi?id=184333) | Fixed
 WPT   | [PR 9950: Fix link to w3c-test.org in the running-tests docs](https://github.com/w3c/web-platform-tests/pull/9950) | Merged
-WPT   | [PR 10148: Do not print logs twice when running wpt lint](https://github.com/w3c/web-platform-tests/pull/10148) | In Review
+WPT   | [PR 10148: Do not print logs twice when running wpt lint](https://github.com/w3c/web-platform-tests/pull/10148) | Merged
+Patch | [Export changes to web-platform-test as part of the webkit-patch upload workflow](https://bugs.webkit.org/show_bug.cgi?id=184914) | In Review
+Patch | [A New Build Binaries Fetcher To Support Running Tests Against Different Platforms](https://bugs.webkit.org/show_bug.cgi?id=184920) | In Review
 
 ## JSC
 
