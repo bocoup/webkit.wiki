@@ -26,6 +26,8 @@ Test262 Runner    | [184667: Git ignore the test262 results file](https://bugs.w
 Test262 Runner    | [184926: Auto save the results for Test262](https://bugs.webkit.org/show_bug.cgi?id=184926) | New
 Test262 Runner    | [184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | New
 Test262 Runner    | [184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | New
+Bug fix           | [185030: Token misspelled "tocken" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185030) | Submitted
+
 
 ## BigInt specification proposal
 
