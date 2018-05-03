@@ -29,7 +29,9 @@ Test262 Runner    | [184926: Auto save the results for Test262](https://bugs.web
 Test262 Runner    | [184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | New
 Test262 Runner    | [184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | New
 Bug fix           | [185030: Token misspelled "tocken" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185030) | Fixed
-
+Bug fix           | [185200: test262/Runner.pm: save summary to file ](https://bugs.webkit.org/show_bug.cgi?id=185200) | Fixed
+Bug fix           | [185202:  test262/Runner.pm: performance improvements ](https://bugs.webkit.org/show_bug.cgi?id=185202) | In Review
+Bug fix           | [185250:  test262/Runner.pm: minor fixes ](https://bugs.webkit.org/show_bug.cgi?id=185250) | In Progress
 
 ## BigInt specification proposal
 
