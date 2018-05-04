@@ -36,7 +36,6 @@ Bug fix | [185263: cleanup modules usage for the Test262-Runner](https://bugs.we
 Bug fix | [185304: Test262-Runner: place the processCLI inside the main call](https://bugs.webkit.org/show_bug.cgi?id=185304) | Fixed
 Bug fix | [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | New
 Bug fix | [185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | New
-https://bugs.webkit.org/show_bug.cgi?id=184934 - Detaching the old runner
 
 ## BigInt specification proposal
 
