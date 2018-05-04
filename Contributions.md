@@ -32,7 +32,7 @@ Bug fix           | [185030: Token misspelled "tocken" in error message string](
 Bug fix           | [185200: test262/Runner.pm: save summary to file ](https://bugs.webkit.org/show_bug.cgi?id=185200) | Fixed
 Bug fix           | [185202:  test262/Runner.pm: performance improvements ](https://bugs.webkit.org/show_bug.cgi?id=185202) | In Review
 Bug fix           | [185250:  test262/Runner.pm: minor fixes ](https://bugs.webkit.org/show_bug.cgi?id=185250) | In Progress
-Bug fix           | [185263: cleanup modules usage for the Test262-Runner](https://bugs.webkit.org/show_bug.cgi?id=185263) | New
+Bug fix           | [185263: cleanup modules usage for the Test262-Runner](https://bugs.webkit.org/show_bug.cgi?id=185263) | Fixed
 
 ## BigInt specification proposal
 
