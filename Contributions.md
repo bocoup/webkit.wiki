@@ -34,8 +34,9 @@ Test262 Runner    | [185202:  test262/Runner.pm: performance improvements ](http
 Bug fix | [185250:  test262/Runner.pm: minor fixes ](https://bugs.webkit.org/show_bug.cgi?id=185250) | Fixed
 Bug fix | [185263: cleanup modules usage for the Test262-Runner](https://bugs.webkit.org/show_bug.cgi?id=185263) | Fixed
 Bug fix | [185304: Test262-Runner: place the processCLI inside the main call](https://bugs.webkit.org/show_bug.cgi?id=185304) | Fixed
-Bug fix | [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | New
-Bug fix | [185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | New
+T262 Runner | [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | Fixed
+Bug fix | [185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | WONTFIX
+T262 Runner | [185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
 
 ## BigInt specification proposal
 
