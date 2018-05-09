@@ -42,7 +42,7 @@ Bug fix           | [185436: Conversion misspelled "Convertion" in error message
 T262 Runner | [185389: Test262-Runner: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
 T262 Runner | [185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
 T262 Runner | [185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
-T262 Runner | [185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | Fixed
+T262 Runner | [185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | In Review
 
 ## BigInt specification proposal
 
