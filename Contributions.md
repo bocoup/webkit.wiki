@@ -26,8 +26,8 @@ Test files        | [184266: Update Test262 to April 6 version](https://bugs.web
 Test262 files bug | [184425: Fix errant Test262 files with CRLF to use LF](https://bugs.webkit.org/show_bug.cgi?id=184425) | Fixed
 Test262 Runner    | [184667: Git ignore the test262 results file](https://bugs.webkit.org/show_bug.cgi?id=184667) | Fixed
 Test262 Runner    | [184926: Auto save the results for Test262](https://bugs.webkit.org/show_bug.cgi?id=184926) | Fixed
-Test262 Runner    | [184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | New
-Test262 Runner    | [184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | New
+Test262 Runner    | [184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | Fixed
+Test262 Runner    | [184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | In Review
 Bug fix           | [185030: Token misspelled "tocken" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185030) | Fixed
 Bug fix           | [185200: test262/Runner.pm: save summary to file ](https://bugs.webkit.org/show_bug.cgi?id=185200) | Fixed
 Test262 Runner    | [185202:  test262/Runner.pm: performance improvements ](https://bugs.webkit.org/show_bug.cgi?id=185202) | Fixed
@@ -36,9 +36,9 @@ Bug fix | [185263: cleanup modules usage for the Test262-Runner](https://bugs.we
 Bug fix | [185304: Test262-Runner: place the processCLI inside the main call](https://bugs.webkit.org/show_bug.cgi?id=185304) | Fixed
 T262 Runner | [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | Fixed
 Bug fix | [185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | WONTFIX
-T262 Runner | [185389: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | New
+T262 Runner | [185389: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
 T262 Runner | [185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
-Bug fix           | [185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
+Bug fix | [185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
 T262 Runner | [185389: Test262-Runner: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
 T262 Runner | [185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
 T262 Runner | [185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
