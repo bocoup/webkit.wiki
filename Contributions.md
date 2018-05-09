@@ -43,6 +43,7 @@ T262 Runner | [185389: Test262-Runner: move input files to JSTests/test262](http
 T262 Runner | [185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
 T262 Runner | [185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
 T262 Runner | [185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | In Review
+Bug Fix | [185476: Fix ArraySpeciesCreate to return a new Array when the given object is not an array](https://bugs.webkit.org/show_bug.cgi?id=185476) | Fixed
 
 ## BigInt specification proposal
 
