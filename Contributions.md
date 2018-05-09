@@ -41,8 +41,6 @@ T262 Runner | [185390: Adds unicore/Exact.pl to the local lib folder](https://bu
 Bug fix           | [185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
 
 
-https://bugs.webkit.org/show_bug.cgi?id=185436
-
 ## BigInt specification proposal
 
 Type  | Link                                                           | Status
