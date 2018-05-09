@@ -38,6 +38,10 @@ T262 Runner | [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs
 Bug fix | [185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | WONTFIX
 T262 Runner | [185389: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | New
 T262 Runner | [185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
+Bug fix           | [185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
+
+
+https://bugs.webkit.org/show_bug.cgi?id=185436
 
 ## BigInt specification proposal
 
