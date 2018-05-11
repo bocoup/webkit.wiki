@@ -40,12 +40,18 @@ Description/Link | Status
 [185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
 [185389: Test262-Runner: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
 [185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
-[185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | In Review
+[185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | Fixed
 [185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
 [185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
+[185444: Test262-Runner: Add base Perl UnicodeData](https://bugs.webkit.org/show_bug.cgi?id=185444) | Fixed
 [185476: Fix ArraySpeciesCreate to return a new Array when the given object is not an array](https://bugs.webkit.org/show_bug.cgi?id=185476) | Fixed
-[185482: Update Test262 tests through the new import script - 20180509](https://bugs.webkit.org/show_bug.cgi?id=185482) | New
+[185482: Update Test262 tests through the new import script - 20180509](https://bugs.webkit.org/show_bug.cgi?id=185482) | Fixed
+[185488: Fix Test262 Runner to have DYLD_FRAMEWORK_PATH always set](https://bugs.webkit.org/show_bug.cgi?id=185488) | Fixed
+[185491: Test262-Runner: Improve the verbose output](https://bugs.webkit.org/show_bug.cgi?id=185491) | Fixed
+[185495: ArraySpeciesCreate not checking for max length on array like objects](https://bugs.webkit.org/show_bug.cgi?id=185495) | Fixed
+[185513: [Build Bot] Restore configuration options to the Test262 Runner](https://bugs.webkit.org/show_bug.cgi?id=185514) | Fixed
 [185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | New
+
 
 ## BigInt specification proposal
 
