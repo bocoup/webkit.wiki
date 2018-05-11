@@ -36,9 +36,8 @@ Description/Link | Status
 [185304: Test262-Runner: place the processCLI inside the main call](https://bugs.webkit.org/show_bug.cgi?id=185304) | Fixed
 [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | Fixed
 [185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | WONTFIX
-[185389: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
-[185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
 [185389: Test262-Runner: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
+[185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
 [185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
 [185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | Fixed
 [185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
