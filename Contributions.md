@@ -18,34 +18,34 @@ Patch | [184920: A New Build Binaries Fetcher To Support Running Tests Against D
 
 ## JSC
 
-Type              | Description/Link | Status
-------------------|------------------|-------
-Bug fix           | [182552: Nit fix for ruby script called through Perl](https://bugs.webkit.org/show_bug.cgi?id=182552) | Fixed
-New Feature       | [183343: Test262 runner and import scripts](https://bugs.webkit.org/show_bug.cgi?id=183343) | Fixed
-Test files        | [184266: Update Test262 to April 6 version](https://bugs.webkit.org/show_bug.cgi?id=184266) | Fixed
-Test262 files bug | [184425: Fix errant Test262 files with CRLF to use LF](https://bugs.webkit.org/show_bug.cgi?id=184425) | Fixed
-Test262 Runner    | [184667: Git ignore the test262 results file](https://bugs.webkit.org/show_bug.cgi?id=184667) | Fixed
-Test262 Runner    | [184926: Auto save the results for Test262](https://bugs.webkit.org/show_bug.cgi?id=184926) | Fixed
-Test262 Runner    | [184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | Fixed
-Test262 Runner    | [184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | In Review
-Bug fix           | [185030: Token misspelled "tocken" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185030) | Fixed
-Bug fix           | [185200: test262/Runner.pm: save summary to file ](https://bugs.webkit.org/show_bug.cgi?id=185200) | Fixed
-Test262 Runner    | [185202:  test262/Runner.pm: performance improvements ](https://bugs.webkit.org/show_bug.cgi?id=185202) | Fixed
-Bug fix | [185250:  test262/Runner.pm: minor fixes ](https://bugs.webkit.org/show_bug.cgi?id=185250) | Fixed
-Bug fix | [185263: cleanup modules usage for the Test262-Runner](https://bugs.webkit.org/show_bug.cgi?id=185263) | Fixed
-Bug fix | [185304: Test262-Runner: place the processCLI inside the main call](https://bugs.webkit.org/show_bug.cgi?id=185304) | Fixed
-T262 Runner | [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | Fixed
-Bug fix | [185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | WONTFIX
-T262 Runner | [185389: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
-T262 Runner | [185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
-Bug fix | [185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
-T262 Runner | [185389: Test262-Runner: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
-T262 Runner | [185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
-T262 Runner | [185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
-T262 Runner | [185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | In Review
-Bug Fix | [185476: Fix ArraySpeciesCreate to return a new Array when the given object is not an array](https://bugs.webkit.org/show_bug.cgi?id=185476) | Fixed
-Bug Fix | [185482: Update Test262 tests through the new import script - 20180509](https://bugs.webkit.org/show_bug.cgi?id=185482) | New
-Bug Fix | [185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | New
+Description/Link | Status
+-----------------|-------
+[182552: Nit fix for ruby script called through Perl](https://bugs.webkit.org/show_bug.cgi?id=182552) | Fixed
+[183343: Test262 runner and import scripts](https://bugs.webkit.org/show_bug.cgi?id=183343) | Fixed
+[184266: Update Test262 to April 6 version](https://bugs.webkit.org/show_bug.cgi?id=184266) | Fixed
+[184425: Fix errant Test262 files with CRLF to use LF](https://bugs.webkit.org/show_bug.cgi?id=184425) | Fixed
+[184667: Git ignore the test262 results file](https://bugs.webkit.org/show_bug.cgi?id=184667) | Fixed
+[184926: Auto save the results for Test262](https://bugs.webkit.org/show_bug.cgi?id=184926) | Fixed
+[184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | Fixed
+[184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | In Review
+[185030: Token misspelled "tocken" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185030) | Fixed
+[185200: test262/Runner.pm: save summary to file ](https://bugs.webkit.org/show_bug.cgi?id=185200) | Fixed
+[185202:  test262/Runner.pm: performance improvements ](https://bugs.webkit.org/show_bug.cgi?id=185202) | Fixed
+[185250:  test262/Runner.pm: minor fixes ](https://bugs.webkit.org/show_bug.cgi?id=185250) | Fixed
+[185263: cleanup modules usage for the Test262-Runner](https://bugs.webkit.org/show_bug.cgi?id=185263) | Fixed
+[185304: Test262-Runner: place the processCLI inside the main call](https://bugs.webkit.org/show_bug.cgi?id=185304) | Fixed
+[185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | Fixed
+[185316: fix the webkit-build-directory to run in Perl 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185316) | WONTFIX
+[185389: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
+[185390: Adds unicore/Exact.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185390) | Fixed
+[185389: Test262-Runner: move input files to JSTests/test262](https://bugs.webkit.org/show_bug.cgi?id=185389) | Fixed
+[185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
+[185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | In Review
+[185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
+[185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
+[185476: Fix ArraySpeciesCreate to return a new Array when the given object is not an array](https://bugs.webkit.org/show_bug.cgi?id=185476) | Fixed
+[185482: Update Test262 tests through the new import script - 20180509](https://bugs.webkit.org/show_bug.cgi?id=185482) | New
+[185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | New
 
 ## BigInt specification proposal
 
