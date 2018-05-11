@@ -29,9 +29,11 @@ Description/Link | Status
 [184933: Set the new Test262-runner to replace the old one on the used bots](https://bugs.webkit.org/show_bug.cgi?id=184933) | Fixed
 [184934: Detach the old Test262 Runner from the stress tests](https://bugs.webkit.org/show_bug.cgi?id=184934) | In Review
 [185030: Token misspelled "tocken" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185030) | Fixed
+[185038: Atomics.*: all Atomic operations and functions must allow "undefined" or non-existant index argument](https://bugs.webkit.org/show_bug.cgi?id=185038) | New
+[185043: Expose `$262.agent.monotonicNow()` for use in testing Atomic operation timeouts](https://bugs.webkit.org/show_bug.cgi?id=185043) | Fixed
 [185200: test262/Runner.pm: save summary to file ](https://bugs.webkit.org/show_bug.cgi?id=185200) | Fixed
-[185202:  test262/Runner.pm: performance improvements ](https://bugs.webkit.org/show_bug.cgi?id=185202) | Fixed
-[185250:  test262/Runner.pm: minor fixes ](https://bugs.webkit.org/show_bug.cgi?id=185250) | Fixed
+[185202: test262/Runner.pm: performance improvements ](https://bugs.webkit.org/show_bug.cgi?id=185202) | Fixed
+[185250: test262/Runner.pm: minor fixes ](https://bugs.webkit.org/show_bug.cgi?id=185250) | Fixed
 [185263: cleanup modules usage for the Test262-Runner](https://bugs.webkit.org/show_bug.cgi?id=185263) | Fixed
 [185304: Test262-Runner: place the processCLI inside the main call](https://bugs.webkit.org/show_bug.cgi?id=185304) | Fixed
 [185314: Adds unicore/PVA.pl to the local lib folder](https://bugs.webkit.org/show_bug.cgi?id=185314) | Fixed
