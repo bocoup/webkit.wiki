@@ -48,7 +48,7 @@ Description/Link | Status
 [185482: Update Test262 tests through the new import script - 20180509](https://bugs.webkit.org/show_bug.cgi?id=185482) | Fixed
 [185488: Fix Test262 Runner to have DYLD_FRAMEWORK_PATH always set](https://bugs.webkit.org/show_bug.cgi?id=185488) | Fixed
 [185491: Test262-Runner: Improve the verbose output](https://bugs.webkit.org/show_bug.cgi?id=185491) | Fixed
-[185495: ArraySpeciesCreate not checking for max length on array like objects](https://bugs.webkit.org/show_bug.cgi?id=185495) | Fixed
+[185495: ArraySpeciesCreate not checking for max length on array like objects](https://bugs.webkit.org/show_bug.cgi?id=185495) | New
 [185513: [Build Bot] Restore configuration options to the Test262 Runner](https://bugs.webkit.org/show_bug.cgi?id=185514) | Fixed
 [185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | New
 
