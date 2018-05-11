@@ -98,3 +98,19 @@ PR    | [1463: ](https://github.com/tc39/test262/pull/1463) | Merged
 PR    | [1474: ](https://github.com/tc39/test262/pull/1474) | Merged
 PR    | [1494: ](https://github.com/tc39/test262/pull/1494) | Merged
 PR    | [1495: ](https://github.com/tc39/test262/pull/1495) | Merged
+
+
+## SpiderMonkey
+
+Type  | Link                                                           | Status
+------|----------------------------------------------------------------|-------
+Feature | [Expose $262.agent.monotonicNow() for Test262 use in testing Atomic operation timeouts](https://bugzilla.mozilla.org/show_bug.cgi?id=1457560) | Merged
+
+
+## V8
+
+Type  | Link                                                           | Status
+------|----------------------------------------------------------------|-------
+Feature | [Expose "$262.agent.monotonicNow()" for use in testing Atomic operation timeouts. Bug: v8:7705](https://chromium-review.googlesource.com/c/v8/v8/+/1033426) | Merged
+
+
