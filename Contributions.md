@@ -45,6 +45,7 @@ T262 Runner | [185426: Test262-Runner: lower number of processes per core](https
 T262 Runner | [185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | In Review
 Bug Fix | [185476: Fix ArraySpeciesCreate to return a new Array when the given object is not an array](https://bugs.webkit.org/show_bug.cgi?id=185476) | Fixed
 Bug Fix | [185482: Update Test262 tests through the new import script - 20180509](https://bugs.webkit.org/show_bug.cgi?id=185482) | New
+Bug Fix | [185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | New
 
 ## BigInt specification proposal
 
