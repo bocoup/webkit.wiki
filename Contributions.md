@@ -51,10 +51,10 @@ Description/Link | Status
 [185491: Test262-Runner: Improve the verbose output](https://bugs.webkit.org/show_bug.cgi?id=185491) | Fixed
 [185495: ArraySpeciesCreate not checking for max length on array like objects](https://bugs.webkit.org/show_bug.cgi?id=185495) | New
 [185513: [Build Bot] Restore configuration options to the Test262 Runner](https://bugs.webkit.org/show_bug.cgi?id=185514) | Fixed
-[185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | New
-[185562: Test262 Runner should search for the Debug JSC by default, not Release](https://bugs.webkit.org/show_bug.cgi?id=185562) | In Review
-[185563: TimeClip's incorrect ToInteger](https://bugs.webkit.org/show_bug.cgi?id=185563) | New
-[185565: Test262: Update skip list from tests results](https://bugs.webkit.org/show_bug.cgi?id=185565) | New
+[185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | In Review
+[185562: Test262 Runner should search for the Debug JSC by default, not Release](https://bugs.webkit.org/show_bug.cgi?id=185562) | Fixed
+[185563: TimeClip's incorrect ToInteger](https://bugs.webkit.org/show_bug.cgi?id=185563) | Fixed
+[185565: Test262: Test262: Fix legacy CRLF eol](https://bugs.webkit.org/show_bug.cgi?id=185565) | In Review
 
 
 
