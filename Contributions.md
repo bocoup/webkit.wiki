@@ -63,6 +63,9 @@ Description/Link | Status
 [185660: test262/Runner.pm: save to supplied expectation file if supplied](https://bugs.webkit.org/show_bug.cgi?id=185660) | Fixed
 [185692: Test262-Runner: Set timer for each test run](https://bugs.webkit.org/show_bug.cgi?id=185692) | Fixed
 [185696: Test262-Runner: Adds a --timeout option](https://bugs.webkit.org/show_bug.cgi?id=185696) | Fixed
+[185696: Test262-Runner: Adds a --timeout option](https://bugs.webkit.org/show_bug.cgi?id=185696) | Fixed
+[185738: - Atomics.load() resulting in segmentation fault](https://bugs.webkit.org/show_bug.cgi?id=185738) | New
+
 
 
 
