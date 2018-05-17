@@ -54,8 +54,12 @@ Description/Link | Status
 [185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | In Review
 [185562: Test262 Runner should search for the Debug JSC by default, not Release](https://bugs.webkit.org/show_bug.cgi?id=185562) | Fixed
 [185563: TimeClip's incorrect ToInteger](https://bugs.webkit.org/show_bug.cgi?id=185563) | Fixed
-[185565: Test262: Test262: Fix legacy CRLF eol](https://bugs.webkit.org/show_bug.cgi?id=185565) | In Review
-
+[185565: Test262: Test262: Fix legacy CRLF eol](https://bugs.webkit.org/show_bug.cgi?id=185565) | Fixed
+[185622: Test262-Runner: Fix RegExp for capturing tests metadata](https://bugs.webkit.org/show_bug.cgi?id=185622) | Fixed
+[185625: Array#indexOf not finding items in array like objects with `.length >= 2 ** 32`](https://bugs.webkit.org/show_bug.cgi?id=185625) | New
+[185628: Test262-Runner: Update config list with some failing tests](https://bugs.webkit.org/show_bug.cgi?id=185628) | In Review
+[185692: Test262-Runner: Set timer for each test run](https://bugs.webkit.org/show_bug.cgi?id=185692) | Fixed
+[185696: Test262-Runner: Adds a --timeout option](https://bugs.webkit.org/show_bug.cgi?id=185696) | Fixed
 
 
 ## BigInt specification proposal
