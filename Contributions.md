@@ -108,7 +108,6 @@ PR    | [1463: ](https://github.com/tc39/test262/pull/1463) | Merged
 PR    | [1474: ](https://github.com/tc39/test262/pull/1474) | Merged
 PR    | [1494: ](https://github.com/tc39/test262/pull/1494) | Merged
 PR    | [1495: ](https://github.com/tc39/test262/pull/1495) | Merged
-
 PR    | [1463: ](https://github.com/tc39/test262/pull/1463) | Merged
 PR    | [1474: ](https://github.com/tc39/test262/pull/1474) | Merged
 PR    | [1494: ](https://github.com/tc39/test262/pull/1494) | Merged
