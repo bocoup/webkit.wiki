@@ -59,13 +59,15 @@ Description/Link | Status
 [185625: Array#indexOf not finding items in array like objects with `.length >= 2 ** 32`](https://bugs.webkit.org/show_bug.cgi?id=185625) | New
 [185628: Test262-Runner: Update config list with some failing tests](https://bugs.webkit.org/show_bug.cgi?id=185628) | In Review
 [185629: test262/Runner.pm: small bugs in CLI and error codes](https://bugs.webkit.org/show_bug.cgi?id=185629) | Fixed
-[185650: test262/Runner.pm: look for jsc in path if cannot call webkit-build-directory](https://bugs.webkit.org/show_bug.cgi?id=185650) | In Review
+[185650: test262/Runner.pm: look for jsc in path if cannot call webkit-build-directory](https://bugs.webkit.org/show_bug.cgi?id=185650) | Fixed
 [185660: test262/Runner.pm: save to supplied expectation file if supplied](https://bugs.webkit.org/show_bug.cgi?id=185660) | Fixed
 [185692: Test262-Runner: Set timer for each test run](https://bugs.webkit.org/show_bug.cgi?id=185692) | Fixed
 [185696: Test262-Runner: Adds a --timeout option](https://bugs.webkit.org/show_bug.cgi?id=185696) | Fixed
-[185696: Test262-Runner: Adds a --timeout option](https://bugs.webkit.org/show_bug.cgi?id=185696) | Fixed
-[185738: - Atomics.load() resulting in segmentation fault](https://bugs.webkit.org/show_bug.cgi?id=185738) | New
-
+[185738: Atomics.load() resulting in segmentation fault](https://bugs.webkit.org/show_bug.cgi?id=185738) | New
+[185744: Update Test262 test files - 2018-05-17](https://bugs.webkit.org/show_bug.cgi?id=185744) | New
+[185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | New
+[185783: test262/Runner.pm: add unit tests](https://bugs.webkit.org/show_bug.cgi?id=185783) | In Review
+	
 
 
 
