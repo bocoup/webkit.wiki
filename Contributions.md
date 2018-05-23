@@ -51,7 +51,7 @@ Description/Link | Status
 [185491: Test262-Runner: Improve the verbose output](https://bugs.webkit.org/show_bug.cgi?id=185491) | Fixed
 [185495: ArraySpeciesCreate not checking for max length on array like objects](https://bugs.webkit.org/show_bug.cgi?id=185495) | New
 [185513: [Build Bot] Restore configuration options to the Test262 Runner](https://bugs.webkit.org/show_bug.cgi?id=185514) | Fixed
-[185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | In Review
+[185514: test262/Runner.pm: isolate runner's dependency on 5.8.8](https://bugs.webkit.org/show_bug.cgi?id=185514) | WONTFIX
 [185562: Test262 Runner should search for the Debug JSC by default, not Release](https://bugs.webkit.org/show_bug.cgi?id=185562) | Fixed
 [185563: TimeClip's incorrect ToInteger](https://bugs.webkit.org/show_bug.cgi?id=185563) | Fixed
 [185565: Test262: Test262: Fix legacy CRLF eol](https://bugs.webkit.org/show_bug.cgi?id=185565) | Fixed
@@ -68,6 +68,7 @@ Description/Link | Status
 [185744: Update Test262 test files - 2018-05-17](https://bugs.webkit.org/show_bug.cgi?id=185744) | New
 [185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | New
 [185783: test262/Runner.pm: add unit tests](https://bugs.webkit.org/show_bug.cgi?id=185783) | In Review
+[185918: test262/Runner.pm: randomize tests for performance](https://bugs.webkit.org/show_bug.cgi?id=185918) | In Review
 	
 
 
