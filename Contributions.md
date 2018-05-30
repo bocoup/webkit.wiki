@@ -63,7 +63,7 @@ Description/Link | Status
 [185660: test262/Runner.pm: save to supplied expectation file if supplied](https://bugs.webkit.org/show_bug.cgi?id=185660) | Fixed
 [185692: Test262-Runner: Set timer for each test run](https://bugs.webkit.org/show_bug.cgi?id=185692) | Fixed
 [185696: Test262-Runner: Adds a --timeout option](https://bugs.webkit.org/show_bug.cgi?id=185696) | Fixed
-[185738: Atomics.load() resulting in segmentation fault](https://bugs.webkit.org/show_bug.cgi?id=185738) | New
+[185738: ~~Atomics.load() resulting in segmentation fault~~ AI for Atomics.load() is too conservative in always clobbering world](https://bugs.webkit.org/show_bug.cgi?id=185738) | Fixed
 [185739: test262/Runner.pm: expand $INC to find webkitdirs.pm](https://bugs.webkit.org/show_bug.cgi?id=185739) | Fixed
 [185744: Update Test262 test files - 2018-05-17](https://bugs.webkit.org/show_bug.cgi?id=185744) | New
 [185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | New
