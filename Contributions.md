@@ -69,7 +69,8 @@ Description/Link | Status
 [185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | New
 [185783: test262/Runner.pm: add unit tests](https://bugs.webkit.org/show_bug.cgi?id=185783) | In Review
 [185918: test262/Runner.pm: randomize tests for performance](https://bugs.webkit.org/show_bug.cgi?id=185918) | In Review
-	
+[186399: test262/Runner.pm: minor updates](https://bugs.webkit.org/show_bug.cgi?id=186399) | In Review
+
 
 
 
