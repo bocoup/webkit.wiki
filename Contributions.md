@@ -65,13 +65,13 @@ Description/Link | Status
 [185696: Test262-Runner: Adds a --timeout option](https://bugs.webkit.org/show_bug.cgi?id=185696) | Fixed
 [185738: ~~Atomics.load() resulting in segmentation fault~~ AI for Atomics.load() is too conservative in always clobbering world](https://bugs.webkit.org/show_bug.cgi?id=185738) | Fixed
 [185739: test262/Runner.pm: expand $INC to find webkitdirs.pm](https://bugs.webkit.org/show_bug.cgi?id=185739) | Fixed
-[185744: Update Test262 test files - 2018-05-17](https://bugs.webkit.org/show_bug.cgi?id=185744) | New
-[185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | New
-[185783: test262/Runner.pm: add unit tests](https://bugs.webkit.org/show_bug.cgi?id=185783) | In Review
+[185744: Update Test262 test files - 2018-05-17](https://bugs.webkit.org/show_bug.cgi?id=185744) | Fixed*
+[185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | In Review
+[185783: test262/Runner.pm: add unit tests](https://bugs.webkit.org/show_bug.cgi?id=185783) | Fixed
 [185918: test262/Runner.pm: randomize tests for performance](https://bugs.webkit.org/show_bug.cgi?id=185918) | In Review
-[186399: test262/Runner.pm: minor updates](https://bugs.webkit.org/show_bug.cgi?id=186399) | In Review
-
-
+[186399: test262/Runner.pm: minor updates](https://bugs.webkit.org/show_bug.cgi?id=186399) | Fixed
+[186443: Test262-Runner: Improve files queue to optimize CPU usage/balancing](https://bugs.webkit.org/show_bug.cgi?id=186443) | In Review
+[186527: [test262-runner] Test output should summarize tests that are unexpectedly passing/failing](https://bugs.webkit.org/show_bug.cgi?id=186527) | New
 
 
 ## BigInt specification proposal
