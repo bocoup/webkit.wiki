@@ -42,5 +42,5 @@ Non-mvp features outlined below.
 
 ## Infra
 - [ ] make github user account, with forks of target and source projects and setup travis account with github user credentials [0.25d]
-- [ ] create chron job for running exporter script with jsc as the specificed engine [1.5d]
+- [ ] create cron job for running exporter script with jsc as the specified engine [1.5d]
 - [ ] Create job for running tests, linter, and requests
