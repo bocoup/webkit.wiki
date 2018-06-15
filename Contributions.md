@@ -71,9 +71,11 @@ Description/Link | Status
 [185918: test262/Runner.pm: randomize tests for performance](https://bugs.webkit.org/show_bug.cgi?id=185918) | In Review
 [186399: test262/Runner.pm: minor updates](https://bugs.webkit.org/show_bug.cgi?id=186399) | Fixed
 [186443: Test262-Runner: Improve files queue to optimize CPU usage/balancing](https://bugs.webkit.org/show_bug.cgi?id=186443) | In Review
-[186527: [test262-runner] Test output should summarize tests that are unexpectedly passing/failing](https://bugs.webkit.org/show_bug.cgi?id=186527) | New
+[186527: [test262-runner] Test output should summarize tests that are unexpectedly passing/failing](https://bugs.webkit.org/show_bug.cgi?id=186527) | Fixed
 [186573: test262/Runner.pm: fix one test (can't find jsc)](https://bugs.webkit.org/show_bug.cgi?id=186573) | Fixed
 [186626: [test262-runner] Improve displayed settings, use rel paths](https://bugs.webkit.org/show_bug.cgi?id=186626) | New
+[186660: [test262-runner] test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | New
+
 
 ## BigInt specification proposal
 
