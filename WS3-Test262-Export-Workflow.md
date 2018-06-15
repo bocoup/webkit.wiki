@@ -29,6 +29,19 @@
 | File does not exist in test262/vendor/jsc yet          | Newly added JSC file does NOT meet export criteria | test       | Do not export file        |
 
 
+### Testing
+
+To Assist with testing the above scenarios we've staged a mock vendor and test262 repo preconfigured to result in all of the scenarios listed in the above table.
+
+**Mock Vendor Repo:** https://github.com/bmac/mock-webkit
+
+**Initial vendor repo commit:** [89f5ed7](https://github.com/bmac/mock-webkit/tree/89f5ed7d783be04125928f3d876113e16c9b97bf)
+
+**Mock Test262 Repo:** https://github.com/bmac/mock-test262
+
+**Initial Test262 repo commit:** [e94d135](https://github.com/bmac/mock-test262/tree/e94d135cda835088a4b29633d01c3e599cb55be1)
+
+
 ## Non-MVP: 
 
 #### Managing Changes to Test Dependency Files:
