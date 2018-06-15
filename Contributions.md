@@ -74,7 +74,7 @@ Description/Link | Status
 [186527: [test262-runner] Test output should summarize tests that are unexpectedly passing/failing](https://bugs.webkit.org/show_bug.cgi?id=186527) | Fixed
 [186573: test262/Runner.pm: fix one test (can't find jsc)](https://bugs.webkit.org/show_bug.cgi?id=186573) | Fixed
 [186626: [test262-runner] Improve displayed settings, use rel paths](https://bugs.webkit.org/show_bug.cgi?id=186626) | New
-[186660: [test262-runner] test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | New
+[186660: [test262-runner] test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | In Review
 
 
 ## BigInt specification proposal
