@@ -35,7 +35,7 @@ To Assist with testing the above scenarios we've staged a mock vendor and test26
 
 **Mock Vendor Repo:** https://github.com/bmac/mock-webkit
 
-**Initial vendor repo commit:** [baf0290](https://github.com/bmac/mock-webkit/tree/baf0290)
+**Initial vendor repo commit:** [06105ac](https://github.com/bmac/mock-webkit/tree/06105ac)
 
 **Mock Test262 Repo:** https://github.com/bmac/mock-test262
 
