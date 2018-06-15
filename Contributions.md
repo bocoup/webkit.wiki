@@ -43,7 +43,7 @@ Description/Link | Status
 [185392: Test262-Runner: create results dir for results of test262 run](https://bugs.webkit.org/show_bug.cgi?id=185392) | Fixed
 [185395: Test262-Runner: --failing-files uses results file not expectations](https://bugs.webkit.org/show_bug.cgi?id=185395) | Fixed
 [185426: Test262-Runner: lower number of processes per core](https://bugs.webkit.org/show_bug.cgi?id=185426) | Fixed
-[185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | In Review
+[185436: Conversion misspelled "Convertion" in error message string](https://bugs.webkit.org/show_bug.cgi?id=185436) | Fixed
 [185444: Test262-Runner: Add base Perl UnicodeData](https://bugs.webkit.org/show_bug.cgi?id=185444) | Fixed
 [185476: Fix ArraySpeciesCreate to return a new Array when the given object is not an array](https://bugs.webkit.org/show_bug.cgi?id=185476) | Fixed
 [185482: Update Test262 tests through the new import script - 20180509](https://bugs.webkit.org/show_bug.cgi?id=185482) | Fixed
@@ -74,7 +74,7 @@ Description/Link | Status
 [186527: [test262-runner] Test output should summarize tests that are unexpectedly passing/failing](https://bugs.webkit.org/show_bug.cgi?id=186527) | Fixed
 [186573: test262/Runner.pm: fix one test (can't find jsc)](https://bugs.webkit.org/show_bug.cgi?id=186573) | Fixed
 [186626: [test262-runner] Improve displayed settings, use rel paths](https://bugs.webkit.org/show_bug.cgi?id=186626) | Fixed
-[186660: [test262-runner] test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | In Review
+[186660: test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | In Review
 [186685: Support Unicode 11](https://bugs.webkit.org/show_bug.cgi?id=186685) | New
 [186686: [ESNext] Symbol.prototype.description](https://bugs.webkit.org/show_bug.cgi?id=186686) | New
 [186691: `[[OwnPropertyKeys]]` order with large integer index keys up to 2 ** 53 - 1](https://bugs.webkit.org/show_bug.cgi?id=186691) | New
