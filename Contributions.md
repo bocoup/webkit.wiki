@@ -57,7 +57,7 @@ Description/Link | Status
 [185565: Test262: Test262: Fix legacy CRLF eol](https://bugs.webkit.org/show_bug.cgi?id=185565) | Fixed
 [185622: Test262-Runner: Fix RegExp for capturing tests metadata](https://bugs.webkit.org/show_bug.cgi?id=185622) | Fixed
 [185625: Array#indexOf not finding items in array like objects with `.length >= 2 ** 32`](https://bugs.webkit.org/show_bug.cgi?id=185625) | New
-[185628: Test262-Runner: Update config list with some failing tests](https://bugs.webkit.org/show_bug.cgi?id=185628) | In Review
+[185628: Test262-Runner: Update config list with some failing tests](https://bugs.webkit.org/show_bug.cgi?id=185628) | Fixed
 [185629: test262/Runner.pm: small bugs in CLI and error codes](https://bugs.webkit.org/show_bug.cgi?id=185629) | Fixed
 [185650: test262/Runner.pm: look for jsc in path if cannot call webkit-build-directory](https://bugs.webkit.org/show_bug.cgi?id=185650) | Fixed
 [185660: test262/Runner.pm: save to supplied expectation file if supplied](https://bugs.webkit.org/show_bug.cgi?id=185660) | Fixed
@@ -66,15 +66,21 @@ Description/Link | Status
 [185738: ~~Atomics.load() resulting in segmentation fault~~ AI for Atomics.load() is too conservative in always clobbering world](https://bugs.webkit.org/show_bug.cgi?id=185738) | Fixed
 [185739: test262/Runner.pm: expand $INC to find webkitdirs.pm](https://bugs.webkit.org/show_bug.cgi?id=185739) | Fixed
 [185744: Update Test262 test files - 2018-05-17](https://bugs.webkit.org/show_bug.cgi?id=185744) | Fixed*
-[185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | In Review
+[185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | Fixed
 [185783: test262/Runner.pm: add unit tests](https://bugs.webkit.org/show_bug.cgi?id=185783) | Fixed
 [185918: test262/Runner.pm: randomize tests for performance](https://bugs.webkit.org/show_bug.cgi?id=185918) | In Review
 [186399: test262/Runner.pm: minor updates](https://bugs.webkit.org/show_bug.cgi?id=186399) | Fixed
 [186443: Test262-Runner: Improve files queue to optimize CPU usage/balancing](https://bugs.webkit.org/show_bug.cgi?id=186443) | In Review
 [186527: [test262-runner] Test output should summarize tests that are unexpectedly passing/failing](https://bugs.webkit.org/show_bug.cgi?id=186527) | Fixed
 [186573: test262/Runner.pm: fix one test (can't find jsc)](https://bugs.webkit.org/show_bug.cgi?id=186573) | Fixed
-[186626: [test262-runner] Improve displayed settings, use rel paths](https://bugs.webkit.org/show_bug.cgi?id=186626) | New
+[186626: [test262-runner] Improve displayed settings, use rel paths](https://bugs.webkit.org/show_bug.cgi?id=186626) | Fixed
 [186660: [test262-runner] test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | In Review
+[186685: Support Unicode 11](https://bugs.webkit.org/show_bug.cgi?id=186685) | New
+[186686: [ESNext] Symbol.prototype.description](https://bugs.webkit.org/show_bug.cgi?id=186686) | New
+[186691: `[[OwnPropertyKeys]]` order with large integer index keys up to 2 ** 53 - 1](https://bugs.webkit.org/show_bug.cgi?id=186691) | New
+[186694: [ESNExt] String.prototype.matchAll](https://bugs.webkit.org/show_bug.cgi?id=186694) | New
+[186695: Update Test262 2018-06-15](https://bugs.webkit.org/show_bug.cgi?id=186695) | New
+[186707: Handle items from the config list with inline comments](https://bugs.webkit.org/show_bug.cgi?id=186707) | New
 
 
 ## BigInt specification proposal
