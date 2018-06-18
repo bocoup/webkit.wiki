@@ -16,7 +16,7 @@ Any *`non-mvp`* features or tasks are annotated with this flag
 - [x] Extend git util with support for fetching and comparing diff's between the target, and source repos using the sha in config as a baseline (HEAD >--< SHA) [2d]
 - [x] Extend git util with support for filtering diff name & status lists to include target & source directory and exclude glob path patterns in config [1d]
 - [x] Extend git util with support for transforming the filtered diff name & status lists for safer parsing, and publish final lists to files in the working os temp dir [0.5d]
-- [ ] Extend git util with support for making a commit [0.5d]
+- [ ]  Extend git util with support for updating target & source config sha's & making a commit [0.5d]
 - [ ] Extend git with support for a clean up script on success to remove all created, files, logs, and reports [0.5d]
 
 ### File Scenarios, Outcomes and Exporting
