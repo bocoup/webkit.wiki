@@ -39,7 +39,7 @@ To Assist with testing the above scenarios we've staged a mock vendor and test26
 
 **Mock Test262 Repo:** https://github.com/bmac/mock-test262
 
-**Initial Test262 repo commit:** [8ca0035](https://github.com/bmac/mock-test262/tree/8ca0035)
+**Initial Test262 repo commit:** [5d3ed44](https://github.com/bmac/mock-test262/tree/5d3ed44)
 
 
 ## Non-MVP: 
