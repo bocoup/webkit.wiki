@@ -75,12 +75,16 @@ Description/Link | Status
 [186573: test262/Runner.pm: fix one test (can't find jsc)](https://bugs.webkit.org/show_bug.cgi?id=186573) | Fixed
 [186626: [test262-runner] Improve displayed settings, use rel paths](https://bugs.webkit.org/show_bug.cgi?id=186626) | Fixed
 [186660: test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | In Review
-[186685: Support Unicode 11](https://bugs.webkit.org/show_bug.cgi?id=186685) | New
+[186685: Support Unicode 11](https://bugs.webkit.org/show_bug.cgi?id=186685) | Fixed
 [186686: [ESNext] Symbol.prototype.description](https://bugs.webkit.org/show_bug.cgi?id=186686) | New
 [186691: `[[OwnPropertyKeys]]` order with large integer index keys up to 2 ** 53 - 1](https://bugs.webkit.org/show_bug.cgi?id=186691) | New
 [186694: [ESNExt] String.prototype.matchAll](https://bugs.webkit.org/show_bug.cgi?id=186694) | New
-[186695: Update Test262 2018-06-15](https://bugs.webkit.org/show_bug.cgi?id=186695) | New
-[186707: Handle items from the config list with inline comments](https://bugs.webkit.org/show_bug.cgi?id=186707) | New
+[186695: Update Test262 2018-06-15](https://bugs.webkit.org/show_bug.cgi?id=186695) | Fixed
+[186707: Handle items from the config list with inline comments](https://bugs.webkit.org/show_bug.cgi?id=186707) | Fixed
+[186785: [ESNext] global](https://bugs.webkit.org/show_bug.cgi?id=186785) | New
+[186786: [test262-runner] More updates to the skip list](https://bugs.webkit.org/show_bug.cgi?id=186786) | In Review
+[186790: [test262-runner] Print results report to HTML](https://bugs.webkit.org/show_bug.cgi?id=186790) | WIP
+
 
 
 ## BigInt specification proposal
