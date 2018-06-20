@@ -68,13 +68,13 @@ Description/Link | Status
 [185744: Update Test262 test files - 2018-05-17](https://bugs.webkit.org/show_bug.cgi?id=185744) | Fixed*
 [185749: Test262-Runner: Add more information in the summarized stats](https://bugs.webkit.org/show_bug.cgi?id=185749) | Fixed
 [185783: test262/Runner.pm: add unit tests](https://bugs.webkit.org/show_bug.cgi?id=185783) | Fixed
-[185918: test262/Runner.pm: randomize tests for performance](https://bugs.webkit.org/show_bug.cgi?id=185918) | In Review
+[185918: test262/Runner.pm: randomize tests for performance](https://bugs.webkit.org/show_bug.cgi?id=185918) | Won't fix
 [186399: test262/Runner.pm: minor updates](https://bugs.webkit.org/show_bug.cgi?id=186399) | Fixed
-[186443: Test262-Runner: Improve files queue to optimize CPU usage/balancing](https://bugs.webkit.org/show_bug.cgi?id=186443) | In Review
+[186443: Test262-Runner: Improve files queue to optimize CPU usage/balancing](https://bugs.webkit.org/show_bug.cgi?id=186443) | Fixed
 [186527: [test262-runner] Test output should summarize tests that are unexpectedly passing/failing](https://bugs.webkit.org/show_bug.cgi?id=186527) | Fixed
 [186573: test262/Runner.pm: fix one test (can't find jsc)](https://bugs.webkit.org/show_bug.cgi?id=186573) | Fixed
 [186626: [test262-runner] Improve displayed settings, use rel paths](https://bugs.webkit.org/show_bug.cgi?id=186626) | Fixed
-[186660: test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | In Review
+[186660: test262/Runner.pm: option to run test skipped in config file](https://bugs.webkit.org/show_bug.cgi?id=186660) | Fixed
 [186685: Support Unicode 11](https://bugs.webkit.org/show_bug.cgi?id=186685) | Fixed
 [186686: [ESNext] Symbol.prototype.description](https://bugs.webkit.org/show_bug.cgi?id=186686) | New
 [186691: `[[OwnPropertyKeys]]` order with large integer index keys up to 2 ** 53 - 1](https://bugs.webkit.org/show_bug.cgi?id=186691) | New
@@ -82,9 +82,11 @@ Description/Link | Status
 [186695: Update Test262 2018-06-15](https://bugs.webkit.org/show_bug.cgi?id=186695) | Fixed
 [186707: Handle items from the config list with inline comments](https://bugs.webkit.org/show_bug.cgi?id=186707) | Fixed
 [186785: [ESNext] global](https://bugs.webkit.org/show_bug.cgi?id=186785) | New
-[186786: [test262-runner] More updates to the skip list](https://bugs.webkit.org/show_bug.cgi?id=186786) | In Review
-[186790: [test262-runner] Print results report to HTML](https://bugs.webkit.org/show_bug.cgi?id=186790) | WIP
-
+[186786: [test262-runner] More updates to the skip list](https://bugs.webkit.org/show_bug.cgi?id=186786) | Fixed
+[186790: [test262-runner] Print results report to HTML](https://bugs.webkit.org/show_bug.cgi?id=186790) | Fixed
+[186808: [test262-runner] Always save the expectations file in full runs](https://bugs.webkit.org/show_bug.cgi?id=186808) | In Review
+[186824: [test262-runner] Reduce flakiness of unit tests for the runner](https://bugs.webkit.org/show_bug.cgi?id=186824) | Fixed
+[186858: [test262-runner] Improve failures output](https://bugs.webkit.org/show_bug.cgi?id=186858) | New
 
 
 ## BigInt specification proposal
@@ -118,8 +120,8 @@ Patch | [Updated host DYLD_FRAMEWORK_PATH string match to avoid casing or rename
 
 ## test262
 
-Type  | Link                                                           | Status
-------|----------------------------------------------------------------|-------
+Type  | Link                                                | Status
+------|-----------------------------------------------------|-------
 PR    | [1480: ](https://github.com/tc39/test262/pull/1480) | Merged
 PR    | [1479: ](https://github.com/tc39/test262/pull/1479) | Merged
 PR    | [1463: ](https://github.com/tc39/test262/pull/1463) | Merged
