@@ -35,11 +35,11 @@ To Assist with testing the above scenarios we've staged a mock vendor and test26
 
 **Mock Vendor Repo:** https://github.com/test262-automation/mock-webkit
 
-**Initial vendor repo commit for testing:** [06105ac](https://github.com/test262-automation/mock-webkit/tree/06105ac)
+**Initial vendor repo commit for testing:** [de9f990b](https://github.com/test262-automation/mock-webkit/tree/de9f990b)
 
 **Mock Test262 Repo:** https://github.com/test262-automation/mock-test262
 
-**Initial Test262 repo commit for testing:** [5d3ed44](https://github.com/test262-automation/mock-test262/tree/5d3ed44)
+**Initial Test262 repo commit for testing:** [383c176](https://github.com/test262-automation/mock-test262/tree/383c176)
 
 
 ## Non-MVP: 
